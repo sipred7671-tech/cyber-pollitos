@@ -1,0 +1,150 @@
+/* ==========================================================================
+   CYBER POLLITOS - ABOUT, MISSION, VISION & VALUES (about.css)
+   Compact two-column narrative, Mission/Vision pillars, and Values strip/grid.
+   ========================================================================== */
+
+.about__layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: start;
+  margin-bottom: 1.85rem;
+}
+
+.about__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.about__lead {
+  font-size: var(--cp-fs-md);
+  color: var(--cp-navy);
+  font-weight: 600;
+}
+
+.about__highlights {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.about-pillar {
+  padding: 1.25rem 1.35rem;
+}
+
+.about-pillar__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-pillar__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--cp-radius-sm);
+  display: grid;
+  place-items: center;
+  background: var(--cp-accent-sand-soft);
+  border: 1px solid var(--cp-border-subtle);
+  color: var(--cp-navy);
+  flex-shrink: 0;
+}
+
+.about-pillar__title {
+  font-size: var(--cp-fs-md);
+}
+
+.about-pillar p {
+  font-size: var(--cp-fs-sm);
+  line-height: 1.55;
+}
+
+/* Compact Minimalist Values Strip (Home) */
+.values-compact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--cp-border-subtle);
+}
+
+.values-compact__label {
+  font-family: var(--cp-font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cp-periwinkle);
+  margin-right: 0.4rem;
+}
+
+.value-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--cp-radius-pill);
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid var(--cp-border-subtle);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--cp-navy);
+  transition: transform var(--cp-transition-fast), border-color var(--cp-transition-fast), background-color var(--cp-transition-fast);
+}
+
+.value-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--cp-slate);
+  background: var(--cp-accent-sand-soft);
+}
+
+.value-pill span {
+  font-family: var(--cp-font-mono);
+  font-size: 0.68rem;
+  color: var(--cp-slate);
+}
+
+/* Full Values Grid (used on nosotros.html) */
+.values-header {
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.value-card {
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.value-card__index {
+  font-family: var(--cp-font-mono);
+  font-size: var(--cp-fs-xs);
+  font-weight: 700;
+  color: var(--cp-navy);
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  background: var(--cp-accent-sand-soft);
+  border: 1px solid var(--cp-border-subtle);
+}
+
+.value-card__title {
+  font-size: var(--cp-fs-base);
+  margin-bottom: 0.2rem;
+}
+
+.value-card__desc {
+  font-size: var(--cp-fs-sm);
+  color: var(--cp-periwinkle);
+}
