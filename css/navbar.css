@@ -117,8 +117,9 @@
   left: 0;
   bottom: 0;
   width: 0;
-  height: 2px;
-  background: var(--cp-navy);
+  height: 3px;
+  border-radius: 2px;
+  background: var(--cp-yellow);
   transition: width var(--cp-transition-fast);
 }
 
@@ -143,6 +144,17 @@
   font-size: var(--cp-fs-xs);
   text-transform: uppercase;
   letter-spacing: 0.08em;
+}
+
+@media (min-width: 921px) and (max-width: 1120px) {
+  .navbar__menu, .navbar__links {
+    gap: 1rem;
+  }
+
+  .navbar__cta {
+    padding-inline: 0.85rem;
+    letter-spacing: 0.035em;
+  }
 }
 
 /* Mobile Hamburger Toggle */

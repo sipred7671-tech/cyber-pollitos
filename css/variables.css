@@ -12,6 +12,8 @@
   --cp-periwinkle: #78809D;
   --cp-mauve: #AAA2B1;
   --cp-sand: #DBC6C0;
+  --cp-yellow: #FFD452;
+  --cp-butter: #FFF1B5;
 
   /* --- Minimalist Surface Hierarchy --- */
   --cp-bg-primary: #F8F7F8;
@@ -26,7 +28,7 @@
   --cp-accent-cyan-bright: #78809D;
   --cp-accent-cyan-dim: rgba(77, 100, 137, 0.10);
   --cp-accent-cyan-soft: rgba(219, 198, 192, 0.32);
-  --cp-accent-sand-soft: rgba(219, 198, 192, 0.26);
+  --cp-accent-sand-soft: rgba(255, 223, 118, 0.32);
 
   /* --- Text & Neutrals --- */
   --cp-text-white: #1C3150;
@@ -69,7 +71,7 @@
   --cp-fs-xl: 1.35rem;
   --cp-fs-2xl: clamp(1.55rem, 2.6vw, 2rem);
   --cp-fs-3xl: clamp(1.75rem, 3vw, 2.3rem);
-  --cp-fs-hero: clamp(2.25rem, 4.2vw, 3.35rem);
+  --cp-fs-hero: clamp(3.5rem, 6.1vw, 5rem);
 
   /* --- Spacing & Layout (Compact Minimalist) --- */
   --cp-container-max: 1180px;
