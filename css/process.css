@@ -1,0 +1,156 @@
+/* ==========================================================================
+   CYBER POLLITOS - INTERACTIVE WORKFLOW TIMELINE (process.css)
+   Compact 9-phase project management lifecycle timeline with detail panel.
+   ========================================================================== */
+
+.process-wrapper {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.process-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+}
+
+.process-timeline::before {
+  content: '';
+  position: absolute;
+  top: 1.65rem;
+  left: 3%;
+  right: 3%;
+  height: 1.5px;
+  background: linear-gradient(90deg, rgba(170, 162, 177, 0.35), var(--cp-slate), rgba(170, 162, 177, 0.35));
+  z-index: 0;
+}
+
+.process-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.2rem;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.process-step__node {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--cp-font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: #FFFFFF;
+  color: var(--cp-slate);
+  border: 1.5px solid var(--cp-mauve);
+  transition: all var(--cp-transition-fast);
+}
+
+.process-step:hover .process-step__node,
+.process-step.is-active .process-step__node {
+  background: var(--cp-navy);
+  color: #FFFFFF;
+  border-color: var(--cp-navy);
+  box-shadow: 0 0 0 4px rgba(219, 198, 192, 0.45), var(--cp-glow-sm);
+  transform: scale(1.06);
+}
+
+.process-detail.is-switching {
+  animation: cpPhaseFade 0.3s var(--cp-ease-out);
+}
+
+@keyframes cpPhaseFade {
+  from {
+    opacity: 0.55;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.process-step__label {
+  font-family: var(--cp-font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--cp-periwinkle);
+  transition: color var(--cp-transition-fast);
+}
+
+.process-step:hover .process-step__label,
+.process-step.is-active .process-step__label {
+  color: var(--cp-navy);
+}
+
+/* Interactive Phase Detail Console */
+.process-detail {
+  padding: 1.35rem 1.65rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.process-detail__phase {
+  font-family: var(--cp-font-mono);
+  font-size: 0.68rem;
+  color: var(--cp-slate);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.process-detail__title {
+  font-size: var(--cp-fs-lg);
+  margin-bottom: 0.5rem;
+}
+
+.process-detail__desc {
+  font-size: var(--cp-fs-sm);
+}
+
+.process-detail__deliverables {
+  padding: 1rem 1.2rem;
+  border-radius: var(--cp-radius-sm);
+  background: var(--cp-bg-primary);
+  border: 1px solid var(--cp-border-subtle);
+}
+
+.process-detail__deliverables h4 {
+  font-size: var(--cp-fs-xs);
+  color: var(--cp-navy);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.55rem;
+}
+
+.process-detail__deliverables ul {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.process-detail__deliverables li {
+  font-size: 0.82rem;
+  color: var(--cp-text-silver);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.process-detail__deliverables li::before {
+  content: '—';
+  font-size: 0.72rem;
+  color: var(--cp-slate);
+  font-weight: 700;
+}
