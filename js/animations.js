@@ -8,7 +8,8 @@ window.CyberPollitos = window.CyberPollitos || {};
 window.CyberPollitos.initAnimations = () => {
   initScrollReveal();
   initParallax();
-  initServiceFilters();
+  initCategoryFilters('.services-filter', '.service-card[data-category]');
+  initCategoryFilters('.tech-filters', '.tech-tools [data-category]');
   initDetailModal();
   initProjectPreview();
 };
@@ -125,36 +126,30 @@ const initCustomCursor = () => {
   });
 };
 
-const initServiceFilters = () => {
-  const filterBtns = document.querySelectorAll('.services-filter__btn');
-  const serviceCards = document.querySelectorAll('.service-card[data-category]');
-  if (!filterBtns.length || !serviceCards.length) return;
+const initCategoryFilters = (groupSelector, itemSelector) => {
+  const group = document.querySelector(groupSelector);
+  if (!group) return;
 
-  const applyFilter = (category) => {
-    serviceCards.forEach((card) => {
-      const match =
-        category === 'all' ||
-        (category === 'featured' && card.dataset.featured === 'true') ||
-        card.dataset.category === category;
-      card.classList.toggle('is-filtered-out', !match);
+  const buttons = group.querySelectorAll('[data-filter]');
+  const items = document.querySelectorAll(itemSelector);
+  const select = (selected) => {
+    const category = selected.dataset.filter;
+    buttons.forEach((button) => {
+      button.classList.toggle('is-active', button === selected);
+      button.setAttribute('aria-pressed', String(button === selected));
+    });
+
+    items.forEach((item) => {
+      const visible = category === 'all' || item.dataset.category === category ||
+        (category === 'featured' && item.dataset.featured === 'true');
+      item.classList.toggle('is-filtered-out', !visible);
     });
   };
 
-  const activeBtn = document.querySelector('.services-filter__btn.is-active');
-  if (activeBtn) {
-    applyFilter(activeBtn.dataset.filter);
-  }
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const category = btn.dataset.filter;
-
-      filterBtns.forEach((b) => b.classList.remove('is-active'));
-      btn.classList.add('is-active');
-
-      applyFilter(category);
-    });
-  });
+  buttons.forEach((button) => button.addEventListener('click', () => select(button)));
+  const initial = group.querySelector('.is-active');
+  if (initial) select(initial);
+  group.hidden = false;
 };
 
 const initDetailModal = () => {
