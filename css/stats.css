@@ -1,0 +1,54 @@
+/* ==========================================================================
+   CYBER POLLITOS - ANIMATED STATISTICS SECTION (stats.css)
+   Compact Deep Navy (#1C3150) band with warm sand (#DBC6C0) accents.
+   ========================================================================== */
+
+.stats-band {
+  position: relative;
+  padding-block: clamp(2rem, 3.8vw, 2.85rem);
+  background: var(--cp-navy);
+  border-top: 1px solid rgba(170, 162, 177, 0.25);
+  border-bottom: 1px solid rgba(170, 162, 177, 0.25);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+}
+
+.stat-card {
+  padding: 1.15rem 0.9rem;
+  text-align: center;
+  border-radius: var(--cp-radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(170, 162, 177, 0.22);
+  transition: transform var(--cp-transition-base), border-color var(--cp-transition-base), background-color var(--cp-transition-base);
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--cp-sand);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 2px 0 var(--cp-sand);
+}
+
+.stat-card__value {
+  font-family: var(--cp-font-display);
+  font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.stat-card__value span {
+  color: var(--cp-sand);
+}
+
+.stat-card__label {
+  font-size: var(--cp-fs-xs);
+  color: var(--cp-mauve);
+  font-weight: 500;
+}
