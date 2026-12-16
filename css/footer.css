@@ -1,0 +1,112 @@
+/* ==========================================================================
+   CYBER POLLITOS - CORPORATE FOOTER (footer.css)
+   Clean minimalist warm-sand tinted footer allowing natural logo contrast.
+   ========================================================================== */
+
+.footer {
+  position: relative;
+  padding: 2.75rem 0 1.5rem;
+  background: linear-gradient(180deg, rgba(243, 238, 236, 0.82) 0%, rgba(234, 227, 224, 0.90) 100%);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--cp-border-subtle);
+  z-index: var(--cp-z-content);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+  gap: 2rem;
+  padding-bottom: 1.85rem;
+  border-bottom: 1px solid var(--cp-border-subtle);
+}
+
+.footer__logo {
+  height: 62px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+}
+
+.footer__tagline {
+  font-size: var(--cp-fs-sm);
+  color: var(--cp-text-silver);
+  max-width: 320px;
+  margin-bottom: 1rem;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.footer__social-link {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--cp-radius-sm);
+  display: grid;
+  place-items: center;
+  background: #FFFFFF;
+  border: 1px solid var(--cp-border-subtle);
+  color: var(--cp-navy);
+  font-family: var(--cp-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  transition: all var(--cp-transition-fast);
+}
+
+.footer__social-link:hover {
+  background: var(--cp-navy);
+  color: #FFFFFF;
+  border-color: var(--cp-navy);
+  transform: translateY(-2px);
+}
+
+.footer__social-link svg {
+  width: 17px;
+  height: 17px;
+}
+
+.footer__heading {
+  font-family: var(--cp-font-mono);
+  font-size: var(--cp-fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--cp-navy);
+  margin-bottom: 1.1rem;
+}
+
+.footer__list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.footer__list a,
+.footer__list span {
+  font-size: var(--cp-fs-sm);
+  color: var(--cp-text-silver);
+}
+
+.footer__list a:hover {
+  color: var(--cp-navy);
+}
+
+.footer__bottom {
+  padding-top: 1.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: var(--cp-fs-xs);
+  color: var(--cp-periwinkle);
+}
+
+.footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer__legal a:hover {
+  color: var(--cp-navy);
+}
