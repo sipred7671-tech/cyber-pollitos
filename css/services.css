@@ -1,0 +1,116 @@
+/* ==========================================================================
+   CYBER POLLITOS - SERVICES GRID & CARDS (services.css)
+   Compact minimalist service cards with category tabs and clean actions.
+   ========================================================================== */
+
+.services-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.5rem;
+}
+
+.services-filter__btn {
+  padding: 0.45rem 0.95rem;
+  font-size: 0.72rem;
+  font-family: var(--cp-font-mono);
+  letter-spacing: 0.04em;
+  border-radius: var(--cp-radius-pill);
+  border: 1px solid var(--cp-border-subtle);
+  background: #FFFFFF;
+  color: var(--cp-text-silver);
+  cursor: pointer;
+  transition: all var(--cp-transition-fast);
+}
+
+.services-filter__btn:hover {
+  border-color: var(--cp-slate);
+  color: var(--cp-navy);
+}
+
+.services-filter__btn.is-active {
+  border-color: var(--cp-navy);
+  background: var(--cp-navy);
+  color: #FFFFFF;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.service-card {
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  overflow: hidden;
+}
+
+.service-card.is-filtered-out {
+  display: none;
+}
+
+.service-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.service-card__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: var(--cp-accent-sand-soft);
+  border: 1px solid var(--cp-border-subtle);
+  color: var(--cp-navy);
+  transition: transform var(--cp-transition-fast), background-color var(--cp-transition-fast), color var(--cp-transition-fast);
+}
+
+.service-card:hover .service-card__icon {
+  transform: translateY(-2px);
+  background: var(--cp-navy);
+  color: #FFFFFF;
+}
+
+.service-card__icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.service-card__code {
+  font-family: var(--cp-font-mono);
+  font-size: 0.68rem;
+  color: var(--cp-periwinkle);
+}
+
+.service-card__title {
+  font-size: var(--cp-fs-md);
+}
+
+.service-card__desc {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--cp-text-silver);
+  flex: 1;
+}
+
+.service-card__footer {
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--cp-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.services-more {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
