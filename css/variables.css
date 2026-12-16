@@ -1,0 +1,95 @@
+/* ==========================================================================
+   CYBER POLLITOS - DESIGN SYSTEM TOKENS (variables.css)
+   Minimalist palette built around:
+   #1C3150 (Deep Navy) | #4D6489 (Steel Blue) | #78809D (Slate Periwinkle)
+   #AAA2B1 (Lavender Grey) | #DBC6C0 (Warm Sand Blush)
+   ========================================================================== */
+
+:root {
+  /* --- Core Palette Swatches --- */
+  --cp-navy: #1C3150;
+  --cp-slate: #4D6489;
+  --cp-periwinkle: #78809D;
+  --cp-mauve: #AAA2B1;
+  --cp-sand: #DBC6C0;
+
+  /* --- Minimalist Surface Hierarchy --- */
+  --cp-bg-primary: #F8F7F8;
+  --cp-bg-secondary: #FFFFFF;
+  --cp-bg-surface: #F3EEEC;
+  --cp-bg-elevated: #FFFFFF;
+  --cp-bg-navy: #1C3150;
+
+  /* --- Brand Accents --- */
+  --cp-accent-primary: #4D6489;
+  --cp-accent-cyan: #4D6489;
+  --cp-accent-cyan-bright: #78809D;
+  --cp-accent-cyan-dim: rgba(77, 100, 137, 0.10);
+  --cp-accent-cyan-soft: rgba(219, 198, 192, 0.32);
+  --cp-accent-sand-soft: rgba(219, 198, 192, 0.26);
+
+  /* --- Text & Neutrals --- */
+  --cp-text-white: #1C3150;
+  --cp-text-on-dark: #F8F7F8;
+  --cp-text-silver: #4A566B;
+  --cp-text-muted: #78809D;
+  --cp-border-subtle: rgba(170, 162, 177, 0.32);
+  --cp-border-tech: rgba(77, 100, 137, 0.26);
+  --cp-border-glow: rgba(77, 100, 137, 0.45);
+
+  /* --- Status Colors (Muted Editorial Tones) --- */
+  --cp-status-success: #2E7D6B;
+  --cp-status-warning: #B7791F;
+  --cp-status-info: #4D6489;
+  --cp-status-error: #C53030;
+
+  /* --- Clean Minimalist Elevation & Frosted Header --- */
+  --cp-glass-bg: #FFFFFF;
+  --cp-glass-bg-strong: rgba(248, 247, 248, 0.90);
+  --cp-glass-blur: blur(14px);
+
+  /* --- Subtle Architectural Shadows --- */
+  --cp-shadow-card: 0 2px 14px rgba(28, 49, 80, 0.04);
+  --cp-shadow-float: 0 14px 36px rgba(28, 49, 80, 0.08);
+  --cp-glow-sm: 0 4px 14px rgba(77, 100, 137, 0.14);
+  --cp-glow-md: 0 8px 24px rgba(28, 49, 80, 0.16);
+  --cp-glow-lg: 0 14px 34px rgba(28, 49, 80, 0.20);
+
+  /* --- Typography --- */
+  --cp-font-display: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --cp-font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --cp-font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+
+  /* --- Type Scale --- */
+  --cp-fs-xs: 0.75rem;
+  --cp-fs-sm: 0.875rem;
+  --cp-fs-base: 0.96875rem;
+  --cp-fs-md: 1.03125rem;
+  --cp-fs-lg: 1.125rem;
+  --cp-fs-xl: 1.35rem;
+  --cp-fs-2xl: clamp(1.55rem, 2.6vw, 2rem);
+  --cp-fs-3xl: clamp(1.75rem, 3vw, 2.3rem);
+  --cp-fs-hero: clamp(2.25rem, 4.2vw, 3.35rem);
+
+  /* --- Spacing & Layout (Compact Minimalist) --- */
+  --cp-container-max: 1180px;
+  --cp-section-py: clamp(2.5rem, 4.2vw, 3.75rem);
+  --cp-navbar-height: 72px;
+  --cp-radius-sm: 8px;
+  --cp-radius-md: 12px;
+  --cp-radius-lg: 18px;
+  --cp-radius-pill: 9999px;
+
+  /* --- Transitions & Z-Index Layers --- */
+  --cp-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --cp-transition-fast: 0.22s var(--cp-ease-out);
+  --cp-transition-base: 0.34s var(--cp-ease-out);
+  --cp-transition-slow: 0.55s var(--cp-ease-out);
+
+  --cp-z-bg: 0;
+  --cp-z-content: 10;
+  --cp-z-navbar: 100;
+  --cp-z-modal: 200;
+  --cp-z-cursor: 300;
+  --cp-z-preloader: 500;
+}

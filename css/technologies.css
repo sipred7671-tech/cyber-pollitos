@@ -1,0 +1,63 @@
+/* ==========================================================================
+   CYBER POLLITOS - TECHNOLOGY ECOSYSTEM GRID (technologies.css)
+   Compact horizontal pill-cards for 20 technologies without vertical bloat.
+   ========================================================================== */
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+}
+
+.tech-card {
+  padding: 0.7rem 0.85rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  gap: 0.7rem;
+}
+
+.tech-card__badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-family: var(--cp-font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--cp-navy);
+  background: var(--cp-accent-sand-soft);
+  border: 1px solid var(--cp-border-subtle);
+  transition: background-color var(--cp-transition-fast), color var(--cp-transition-fast), border-color var(--cp-transition-fast);
+}
+
+.tech-card:hover .tech-card__badge {
+  background: var(--cp-navy);
+  color: #FFFFFF;
+  border-color: var(--cp-navy);
+}
+
+.tech-card__info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tech-card__name {
+  font-family: var(--cp-font-display);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--cp-navy);
+  line-height: 1.2;
+}
+
+.tech-card__category {
+  font-family: var(--cp-font-mono);
+  font-size: 0.62rem;
+  color: var(--cp-periwinkle);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
