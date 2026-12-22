@@ -1,0 +1,51 @@
+/* Motion system: short, restrained transitions. Navigation remains real multipage. */
+:root{--cp-motion-ease:cubic-bezier(.22,.7,.2,1);--cp-motion-time:300ms}
+@media(prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition{pointer-events:none}
+  .navbar{view-transition-name:cp-navbar}
+  ::view-transition-group(root){animation-duration:320ms;animation-timing-function:var(--cp-motion-ease)}
+  ::view-transition-old(root){animation:cp-page-out 180ms ease-in both;mix-blend-mode:normal}
+  ::view-transition-new(root){animation:cp-page-in 320ms var(--cp-motion-ease) both;mix-blend-mode:normal}
+  ::view-transition-group(cp-navbar){animation-duration:220ms}
+  ::view-transition-old(cp-navbar){animation:cp-nav-out 160ms ease-in both}
+  ::view-transition-new(cp-navbar){animation:cp-nav-in 220ms var(--cp-motion-ease) both}
+  @keyframes cp-page-out{from{opacity:1;translate:0 0}to{opacity:0;translate:0 -5px}}
+  @keyframes cp-page-in{from{opacity:0;translate:0 9px}to{opacity:1;translate:0 0}}
+  @keyframes cp-nav-out{to{opacity:0}}
+  @keyframes cp-nav-in{from{opacity:0}to{opacity:1}}
+  /* Local ZIP + browsers without cross-document view transitions. Never transform main:
+     the fixed background logo must stay attached to the viewport. */
+  .cp-local-motion main,.cp-local-motion .site-footer{transition:opacity 145ms ease-out}
+  .cp-local-motion.cp-page-leaving main,.cp-local-motion.cp-page-leaving .site-footer{opacity:.3}
+  .cp-local-motion.cp-page-entering main,.cp-local-motion.cp-page-entering .site-footer{animation:cp-local-in 300ms var(--cp-motion-ease) both}
+  @keyframes cp-local-in{from{opacity:.35}to{opacity:1}}
+  .elite :is(.navbar__link,.nav-cta,.flow-button,.flow-secondary,.flow-text,.btn,.services-filter__btn,.tech-filters button,.process-step,.exp-process-controls button,.elite-person-open,.elite-tool-open,.chicken-launch,.chicken-suggestions button,.chicken-form button,.impact-detail summary){transition:scale 170ms var(--cp-motion-ease),background-color 240ms ease,color 240ms ease,border-color 240ms ease,box-shadow 240ms ease,transform 240ms var(--cp-motion-ease),opacity 240ms ease}
+  .elite :is(.navbar__link,.nav-cta,.flow-button,.flow-secondary,.flow-text,.btn,.services-filter__btn,.tech-filters button,.process-step,.exp-process-controls button,.elite-person-open,.elite-tool-open,.chicken-launch,.chicken-suggestions button,.chicken-form button,.impact-detail summary):active{scale:.965}
+  .elite .chicken-message{animation:cp-message-in 240ms var(--cp-motion-ease) both}
+  @keyframes cp-message-in{from{opacity:.4;translate:0 5px}to{opacity:1;translate:0 0}}
+  .elite .project-preview[open]{animation:cp-dialog-in 300ms var(--cp-motion-ease)}
+  @keyframes cp-dialog-in{from{opacity:0;translate:0 10px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+  .elite .impact-detail[open] .impact-detail-body{animation:cp-dialog-in 260ms var(--cp-motion-ease)}
+  .elite .process-detail.is-switching{animation:cp-message-in 300ms var(--cp-motion-ease)}
+  @supports(transition-behavior:allow-discrete){
+    .elite :is(.elite-dialog,.project-preview){
+      opacity:0;translate:0 10px;scale:.985;
+      transition:opacity 240ms ease,translate 280ms var(--cp-motion-ease),scale 280ms var(--cp-motion-ease),display 280ms allow-discrete,overlay 280ms allow-discrete;
+    }
+    .elite :is(.elite-dialog,.project-preview)[open]{animation:none;opacity:1;translate:0 0;scale:1}
+    .elite :is(.elite-dialog,.project-preview)::backdrop{opacity:0;transition:opacity 240ms ease,display 280ms allow-discrete,overlay 280ms allow-discrete}
+    .elite :is(.elite-dialog,.project-preview)[open]::backdrop{opacity:1}
+    @starting-style{
+      .elite :is(.elite-dialog,.project-preview)[open]{opacity:0;translate:0 10px;scale:.985}
+      .elite :is(.elite-dialog,.project-preview)[open]::backdrop{opacity:0}
+    }
+    .chicken-panel{opacity:0;translate:0 8px;scale:.985;transform-origin:bottom right;transition:opacity 220ms ease,translate 260ms var(--cp-motion-ease),scale 260ms var(--cp-motion-ease),display 260ms allow-discrete}
+    .chicken-panel:not([hidden]){animation:none;opacity:1;translate:0 0;scale:1}
+    @starting-style{.chicken-panel:not([hidden]){opacity:0;translate:0 8px;scale:.985}}
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  .elite .project-preview,.elite .chicken-message{animation:none!important;transition:none!important}
+}

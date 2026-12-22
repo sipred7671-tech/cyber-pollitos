@@ -132,21 +132,27 @@ const initCategoryFilters = (groupSelector, itemSelector) => {
 
   const buttons = group.querySelectorAll('[data-filter]');
   const items = document.querySelectorAll(itemSelector);
-  const select = (selected) => {
+  const select = (selected, animate = false) => {
     const category = selected.dataset.filter;
     buttons.forEach((button) => {
       button.classList.toggle('is-active', button === selected);
       button.setAttribute('aria-pressed', String(button === selected));
     });
 
+    let stagger=0;
+    const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
     items.forEach((item) => {
       const visible = category === 'all' || item.dataset.category === category ||
         (category === 'featured' && item.dataset.featured === 'true');
       item.classList.toggle('is-filtered-out', !visible);
+      if(item._cpFilterMotion){item._cpFilterMotion.cancel();item._cpFilterMotion=null;}
+      if(animate && visible && !motion.matches && typeof item.animate==='function'){
+        item._cpFilterMotion=item.animate([{opacity:.35,translate:'0 7px'},{opacity:1,translate:'0 0'}],{duration:280,delay:Math.min(stagger++*24,100),easing:'cubic-bezier(.22,.7,.2,1)',fill:'backwards'});
+      }
     });
   };
 
-  buttons.forEach((button) => button.addEventListener('click', () => select(button)));
+  buttons.forEach((button) => button.addEventListener('click', () => select(button, true)));
   const initial = group.querySelector('.is-active');
   if (initial) select(initial);
   group.hidden = false;

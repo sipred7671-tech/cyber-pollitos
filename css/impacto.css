@@ -1,0 +1,73 @@
+/* Impacto: a brand-led, full-width cinematic opening and genuinely compact service catalog. */
+.impacto .flow-hero{border-radius:0 0 34px 34px;background:radial-gradient(ellipse at 76% 38%,#334b6a,#14243c 72%)}
+.impacto .flow-hero__media{inset:0 0 0 23%;mask-image:linear-gradient(90deg,transparent 0%,#000 23%,#000 95%,transparent)}
+.impacto .flow-hero__media video{object-fit:cover;object-position:68% 52%;filter:saturate(.88) brightness(.94)}
+.impacto .flow-hero__shade{background:linear-gradient(90deg,#14243c 0%,#14243cfa 19%,#14243cad 39%,#14243c18 62%,transparent 85%),linear-gradient(0deg,#14243c 0%,#14243cf0 6%,transparent 23%,transparent 90%,#14243c18)}
+.impacto .flow-hero__inner{min-height:clamp(510px,67vh,665px);padding:3.6rem 0 4rem}
+.impacto .flow-hero__copy{max-width:650px}
+.impacto .flow-hero h1{font-weight:600;font-size:clamp(3.6rem,7vw,6.7rem);line-height:.97;letter-spacing:-.065em;max-width:660px}
+.impacto .flow-hero h1 span{color:#adc7e5}
+.impacto .flow-hero p{font-size:clamp(1rem,1.4vw,1.17rem);max-width:445px;margin:1.4rem 0 1.65rem}
+.impacto .flow-hero .flow-button{background:#adc7e5;min-height:54px}
+.impacto .flow-hero video.motion-off{visibility:hidden}
+.impacto .flow-hero__media:has(video.motion-off){background:#1c3150 url('../imagens/Marca%20de%20agua%20tecnol%C3%B3gica%20Cyber%20Pollitos.png') center/cover no-repeat}
+.impacto .impact-services-hero{padding:calc(var(--cp-navbar-height) + 1.55rem) 0 1rem;background:radial-gradient(ellipse at 92% 5%,#adc7e57d,transparent 50%),linear-gradient(180deg,#dce5ef,#e4eaf1)}
+.impacto .impact-services-hero .page-hero__breadcrumb{margin-bottom:.45rem}
+.impacto .impact-services-hero h1{font-size:clamp(2.25rem,4.4vw,3.9rem);font-weight:600;letter-spacing:-.055em;margin-bottom:.55rem}
+.impacto .impact-services-hero .page-hero__desc{font-size:.96rem;line-height:1.45;max-width:690px}
+.impacto #catalogo{padding:1rem 0 1.9rem}
+.impacto #catalogo .services-filter{display:flex;gap:.4rem;margin:0 0 .45rem}
+.impacto #catalogo .services-filter__btn{padding:.55rem .85rem;white-space:nowrap;font-size:.83rem}
+.impacto #catalogo .services-filter__btn[data-filter=all]{margin-left:auto}
+.impacto .exp-filter-meta{font-size:.75rem;margin:.35rem 0 .8rem}
+.impacto .services-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
+.impacto .service-card:not(.is-filtered-out){background:#e9eff6;border:1px solid #4d648924;border-radius:18px;display:grid;grid-template-columns:35px 1fr;grid-template-rows:auto auto auto;column-gap:.7rem;row-gap:.3rem;padding:.9rem .9rem .75rem;align-items:start;min-height:148px;box-shadow:none;transition:transform .25s,background .25s,border-color .25s}
+.impacto .service-card:not(.is-filtered-out):hover{padding:.9rem .9rem .75rem;background:#dce5ef;border-color:#4d64895e;transform:translateY(-2px)}
+.impacto .service-card__top{grid-row:1/4;grid-column:1;display:flex;flex-direction:column;gap:.25rem;align-items:center;justify-content:start}
+.impacto .service-card__icon{width:34px;height:34px;background:#d5e0ed}
+.impacto .service-card__icon svg{height:17px;width:17px}
+.impacto .service-card__code{font-size:.48rem;letter-spacing:0;white-space:nowrap;color:#4d6489}
+.impacto .service-card__title{grid-row:1;grid-column:2;font-size:1rem;line-height:1.26;color:#1c3150;font-weight:700}
+.impacto .service-card__desc{grid-row:2;grid-column:2;font-size:.81rem;line-height:1.45;color:#343f50}
+.impacto .service-card__footer{grid-row:3;grid-column:2;align-self:end}
+.impacto .service-card__footer .btn--ghost{min-height:28px;font-size:.76rem;padding:.25rem 0}
+.impacto .service-card__footer .btn--ghost svg{width:15px;height:15px}
+.impacto #proceso{padding:2.1rem 0 2.3rem}
+.impacto #proceso .section-header{margin-bottom:.9rem}
+.impacto #proceso .section-title{font-size:clamp(1.9rem,3vw,2.65rem)}
+.impacto #proceso .section-eyebrow{font-size:.65rem}
+.impacto .process-wrapper{gap:.65rem}
+.impacto .exp-process-status{font-size:.65rem;margin:0}
+.impacto .process-timeline{padding:.15rem 0}
+.impacto .process-step__node{width:37px;height:37px;font-size:.73rem}
+.impacto .process-timeline::after,.impacto .process-timeline::before{top:20px}
+.impacto .process-step{gap:.35rem}
+.impacto .process-step__label{font-size:.7rem}
+.impacto .exp-process-controls{margin:.1rem 0 .3rem}
+.impacto .exp-process-controls button{min-height:36px;min-width:36px;font-size:.8rem;padding:.35rem .6rem}
+.impacto .process-detail{padding:1.1rem 1.35rem!important;min-height:160px;gap:1rem}
+.impacto .process-detail__title{font-size:clamp(1.2rem,2vw,1.6rem)}
+.impacto .process-detail__desc{font-size:.84rem;line-height:1.45}
+.impacto .process-detail__deliverables{padding:.8rem}
+.impacto .process-detail__deliverables li{font-size:.78rem}
+.impact-more{padding:2rem 0 2.5rem}
+.impact-more-heading{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
+.impact-more-heading h2{font-size:clamp(1.8rem,3vw,2.7rem);font-weight:600;letter-spacing:-.045em;color:#1c3150;line-height:1.15;margin-top:.35rem}
+.impact-more-heading .flow-button{background:#1c3150;color:#eff4fa;border-color:#1c3150}
+.impact-more-heading .flow-button:hover{background:#4d6489}
+.impact-disclosures{border-top:1px solid #4d648933}
+.impact-detail{border-bottom:1px solid #4d648933}
+.impact-detail summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem .4rem;color:#1c3150}
+.impact-detail summary::-webkit-details-marker{display:none}
+.impact-detail summary:hover{background:#adc7e518}
+.impact-detail summary>span{display:flex;flex-direction:column;gap:.2rem}
+.impact-detail summary strong{font-size:1.05rem;font-weight:650}
+.impact-detail summary small{font-size:.81rem;color:#4d6489}
+.impact-detail summary i{font-style:normal;width:32px;height:32px;border:1px solid #4d648944;border-radius:50%;display:grid;place-items:center;font-size:1.3rem;font-weight:500;transition:transform .25s,background .25s,color .25s}
+.impact-detail[open] summary i{transform:rotate(45deg);background:#1c3150;color:#eff4fa}
+.impact-detail-body{padding:.2rem .4rem 1.3rem}
+.impact-detail[open] .impact-detail-body{animation:impact-in .33s var(--flow-ease)}
+@keyframes impact-in{from{opacity:.5;transform:translateY(-5px)}to{opacity:1;transform:none}}
+@media(max-width:920px){.impacto .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impacto .flow-hero__media{inset:0 0 0 15%}.impacto .flow-hero__shade{background:linear-gradient(90deg,#14243cfa 0%,#14243cba 30%,transparent 80%),linear-gradient(0deg,#14243c90,transparent 40%)}}
+@media(max-width:640px){.impacto .flow-hero__inner{min-height:585px;padding:11.8rem 0 2.7rem;justify-content:end}.impacto .flow-hero__media{inset:0 0 30%;mask-image:linear-gradient(180deg,#000 0%,#000 35%,transparent 100%)}.impacto .flow-hero__shade{background:linear-gradient(0deg,#14243c 4%,#14243cf0 35%,#14243c70 60%,transparent 100%)}.impacto .flow-hero h1{font-size:clamp(3rem,11vw,4rem)}.impacto .flow-hero p{font-size:.96rem;margin:.85rem 0 1rem}.impacto .flow-hero .flow-button{min-height:46px;font-size:.82rem}.impacto .services-grid{grid-template-columns:1fr;gap:.5rem}.impacto #catalogo .services-filter__btn[data-filter=all]{margin-left:0}.impacto #catalogo .services-filter__btn{font-size:.75rem;padding:.45rem .65rem}.impacto .service-card:not(.is-filtered-out){min-height:0;padding:.8rem;gap:.3rem .65rem}.impacto .service-card:not(.is-filtered-out):hover{padding:.8rem}.impacto .process-detail{padding:1rem!important;min-height:0}.impact-more-heading{align-items:start;flex-direction:column}.impact-more-heading .flow-button{font-size:.85rem}.impact-detail summary{padding:.8rem .2rem}.impact-detail summary strong{font-size:.94rem}.impact-detail summary small{font-size:.74rem}}
+@media(prefers-reduced-motion:reduce){.impacto *,.impacto *::before,.impacto *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

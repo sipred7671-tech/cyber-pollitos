@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../css/variables.css?v=blue-2">
   <link rel="stylesheet" href="../css/global.css?v=blue-2">
@@ -18,8 +18,17 @@
   <link rel="stylesheet" href="../css/footer.css">
   <link rel="stylesheet" href="../css/animations.css">
   <link rel="stylesheet" href="../css/responsive.css">
+<link rel="stylesheet" href="../css/compact.css">
+<link rel="stylesheet" href="../css/multipagina.css">
+<link rel="stylesheet" href="../css/flow.css">
+<link rel="stylesheet" href="../css/experience.css">
+<link rel="stylesheet" href="../css/impacto.css">
+<link rel="stylesheet" href="../css/pro.css">
+<link rel="stylesheet" href="../css/elite.css">
+<link rel="stylesheet" href="../css/distincion.css">
+<link rel="stylesheet" href="../css/transiciones.css">
 </head>
-<body>
+<body class="compact-subpage page-contacto flow experience impacto pro elite">
   <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
   <div id="preloader" class="preloader" aria-hidden="true">
@@ -36,67 +45,68 @@
       <a href="../index.html" class="navbar__brand" aria-label="Inicio Cyber Pollitos">
         <img src="../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png" alt="Cyber Pollitos" class="navbar__logo" width="69" height="52">
         <div class="navbar__brand-text">
-          <span class="navbar__brand-name">Cyber Pollitos</span>
+          <span class="navbar__brand-name">Cyber <span>Pollitos</span></span>
           <span class="navbar__brand-tag">PMO &amp; Software</span>
         </div>
       </a>
+
       <button class="navbar__toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primary-navigation">
-        <span></span><span></span><span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
-      <nav id="primary-navigation" class="navbar__menu" aria-label="Navegación principal">
-        <ul class="navbar__links">
-          <li><a href="../index.html" class="navbar__link">Inicio</a></li>
-          <li><a href="nosotros.html" class="navbar__link">Nosotros</a></li>
-          <li><a href="servicios.html" class="navbar__link">Servicios</a></li>
-          <li><a href="../index.html#tecnologias" class="navbar__link">Tecnologías</a></li>
-          <li><a href="../index.html#portafolio" class="navbar__link">Ejemplos</a></li>
-          <li><a href="contacto.html" class="navbar__link is-active">Contacto</a></li>
-        </ul>
-        <div class="navbar__actions">
-          <a href="#contact-form" class="btn btn--primary navbar__cta">Preparar consulta</a>
-        </div>
-      </nav>
-    </div>
+
+      <nav id="primary-navigation" class="navbar__menu" aria-label="Navegación principal"><ul class="navbar__links">
+<li><a class="navbar__link" href="../index.html">Inicio</a></li>
+<li><a class="navbar__link" href="servicios.html">Servicios</a></li>
+<li><a class="navbar__link" href="proyectos.html">Proyectos</a></li>
+<li><a class="navbar__link" href="nosotros.html">Nosotros</a></li>
+<li><a class="navbar__link" href="tecnologias.html">Tecnologías</a></li>
+</ul>
+<div class="navbar__actions"><a class="nav-cta is-active" href="contacto.html" aria-current="page">Iniciar proyecto <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></a></div></nav>
+</div>
   </header>
 
   <main id="main-content">
-    <section class="page-hero">
+    <section class="page-hero flow-page-hero elite-contact-hero">
       <div class="container">
         <nav class="page-hero__breadcrumb" aria-label="Ruta de navegación">
           <a href="../index.html">Inicio</a><span aria-hidden="true">/</span><span>Contacto</span>
         </nav>
-        <h1 class="page-hero__title">Hablemos de tu <span class="text-accent">Proyecto</span></h1>
-        <p class="page-hero__desc">
-          Cuéntanos qué necesitas planear, estimar o mejorar. Podemos revisar contigo el estado del proyecto y preparar una propuesta.
-        </p>
+        <h1 class="page-hero__title"><span class="text-accent">Hagamos realidad</span> tu proyecto.</h1>
+        <p class="page-hero__desc">Todo comienza con una conversación. Cuéntanos tu idea y prepara una solicitud de consultoría.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
         <div class="contact-grid">
-          <div class="glass-card contact-form-card reveal">
-            <p id="contact-form-help" class="contact-form-help">Al completar el formulario se abrirá un borrador en tu aplicación de correo para que lo revises y envíes.</p>
+          <div class="glass-card contact-form-card">
+            <div class="elite-form-heading">
+<span class="exp-eyebrow">PRIMER PASO</span><h2>Cuéntanos tu idea.</h2>
+<p>Completa los datos básicos de tu proyecto.</p>
+</div>
+<p id="contact-form-help" class="contact-form-help">Al completar el formulario se abrirá un borrador en tu aplicación de correo para que lo revises y envíes.</p>
             <noscript><p class="contact-form-help">Escríbenos directamente a <a href="mailto:sipred7671@gmail.com">sipred7671@gmail.com</a>.</p></noscript>
             <form id="contact-form" class="contact-form" aria-describedby="contact-form-help" hidden novalidate>
               <div class="form-field">
                 <label for="contact-name">Nombre</label>
-                <input type="text" id="contact-name" name="name" placeholder="Ej. Laura Hernández" required autocomplete="name">
+                <input type="text" id="contact-name" name="name" required autocomplete="name">
                 <span class="form-error" aria-live="polite"></span>
               </div>
               <div class="form-field">
                 <label for="contact-company">Empresa</label>
-                <input type="text" id="contact-company" name="company" placeholder="Ej. Corporativo Tech MX" required autocomplete="organization">
+                <input type="text" id="contact-company" name="company" required autocomplete="organization">
                 <span class="form-error" aria-live="polite"></span>
               </div>
               <div class="form-field">
                 <label for="contact-email">Correo</label>
-                <input type="email" id="contact-email" name="email" placeholder="nombre@empresa.com" required autocomplete="email">
+                <input type="email" id="contact-email" name="email" required autocomplete="email">
                 <span class="form-error" aria-live="polite"></span>
               </div>
               <div class="form-field">
                 <label for="contact-phone">Teléfono</label>
-                <input type="tel" id="contact-phone" name="phone" placeholder="+52 55 5555 5555" required autocomplete="tel">
+                <input type="tel" id="contact-phone" name="phone" required autocomplete="tel">
                 <span class="form-error" aria-live="polite"></span>
               </div>
               <div class="form-field form-field--full">
@@ -108,16 +118,20 @@
               <div class="form-field form-field--full">
                 <button type="submit" class="btn btn--primary">
                   <span>Preparar correo</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                  <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
                 </button>
               </div>
             </form>
           </div>
 
-          <aside class="contact-sidebar reveal" aria-label="Canales corporativos y mapa">
-            <div class="glass-card contact-info-card">
+          <aside class="contact-sidebar" aria-label="Canales de contacto">
+            <div class="elite-contact-intro">
+<span class="exp-eyebrow">CONTACTO DIRECTO</span><h2>Estamos para escucharte.</h2>
+<p>Elige el canal que te resulte más cómodo.</p>
+</div>
+<div class="glass-card contact-info-card">
               <div class="contact-info-item">
-                <div class="contact-info-item__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                <div class="contact-info-item__icon" aria-hidden="true"><svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></div>
                 <div>
                   <span class="contact-info-item__label">Correo electrónico</span>
                   <a id="contact-email-link" href="mailto:sipred7671@gmail.com" class="contact-info-item__value">sipred7671@gmail.com</a>
@@ -125,7 +139,7 @@
                 </div>
               </div>
               <div class="contact-info-item">
-                <div class="contact-info-item__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div class="contact-info-item__icon" aria-hidden="true"><svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
                 <div>
                   <span class="contact-info-item__label">Teléfono empresarial</span>
                   <a href="tel:+525620042005" class="contact-info-item__value">+52 56 2004 2005</a>
@@ -133,10 +147,10 @@
                 </div>
               </div>
               <div class="contact-info-item">
-                <div class="contact-info-item__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div class="contact-info-item__icon" aria-hidden="true"><svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
                 <div>
                   <span class="contact-info-item__label">Ubicación y modalidades</span>
-                  <span class="contact-info-item__value">Av. Paseo de la Reforma 225, Ciudad de México</span>
+                  <span class="contact-info-item__value">Ciudad de México</span>
                   <p class="contact-info-item__note">Atención presencial, remota e híbrida.</p>
                 </div>
               </div>
@@ -146,46 +160,39 @@
               <h2 class="contact-channels__title">Redes sociales</h2>
               <ul class="contact-channels">
                 <li><a href="https://www.instagram.com/cyber_pollitos/">Instagram · @cyber_pollitos</a></li>
-                <li><a href="https://x.com/cyber_pollitos">X · @cyber_pollitos</a></li>
-                <li><a href="https://github.com/cyber-pollitos">GitHub · cyber-pollitos</a></li>
-                <li>Facebook · Cyber Pollitos</li>
-                <li>LinkedIn · Cyber Pollitos Consultoría</li>
-              </ul>
+                </ul>
             </div>
 
-            <section class="glass-card contact-map" aria-labelledby="map-heading">
-              <div class="contact-map__header">
-                <h3 id="map-heading">Av. Paseo de la Reforma 225, CDMX</h3>
-                <p>Agenda tu visita por teléfono o correo electrónico.</p>
-              </div>
-              <iframe
-                title="Cyber Pollitos en Av. Paseo de la Reforma 225, Ciudad de México"
-                src="https://www.google.com/maps?q=Av.+Paseo+de+la+Reforma+225%2C+Ciudad+de+M%C3%A9xico%2C+M%C3%A9xico&amp;z=17&amp;hl=es&amp;output=embed"
-                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
-              </iframe>
-              <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paseo+de+la+Reforma+225%2C+Ciudad+de+M%C3%A9xico%2C+M%C3%A9xico"
-                 target="_blank" rel="noopener noreferrer">Abrir en Google Maps ↗</a>
-            </section>
-          </aside>
+            </aside>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer__bottom">
-        <p>© <span id="current-year">2026</span> Cyber Pollitos. Todos los derechos reservados.</p>
-        <div class="footer__legal">
-          <a href="../index.html">Inicio</a>
-          <a href="servicios.html">Servicios</a>
-        </div>
-      </div>
+  <footer class="site-footer"><div class="container site-footer__grid">
+    <div class="site-footer__brand">
+<a href="../index.html"><img src="../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png" alt="Cyber Pollitos" width="69" height="52"></a><strong>Cyber Pollitos</strong><p>Nido de grandes proyectos.</p>
+</div>
+    <nav aria-label="Navegación del pie"><h2>Explora</h2>
+<ul>
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="proyectos.html">Proyectos</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="tecnologias.html">Tecnologías</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul></nav>
+    <div>
+<h2>Contacto</h2>
+<ul>
+<li><a href="mailto:sipred7671@gmail.com">sipred7671@gmail.com</a></li>
+<li><a href="tel:+525620042005">+52 56 2004 2005</a></li>
+<li><a href="https://www.instagram.com/cyber_pollitos/">@cyber_pollitos</a></li>
+</ul>
+</div>
     </div>
-  </footer>
-
-  <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Volver al inicio">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 15l-6-6-6 6"/></svg>
+<div class="container site-footer__bottom">© <span id="current-year">2026</span> Cyber Pollitos · Todos los derechos reservados.</div></footer><button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Volver al inicio">
+    <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 15l-6-6-6 6"></path></svg>
   </button>
 
   <script defer src="../js/navbar.js"></script>
@@ -193,5 +200,9 @@
   <script defer src="../js/scroll.js"></script>
   <script defer src="../js/contact.js"></script>
   <script defer src="../js/main.js"></script>
+<script defer src="../js/flow.js"></script>
+<script defer src="../js/experience.js"></script>
+<script defer src="../js/chicken.js"></script>
+<script defer src="../js/transiciones.js"></script>
 </body>
 </html>

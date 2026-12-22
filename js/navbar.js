@@ -9,11 +9,10 @@ window.CyberPollitos.initNavbar = () => {
   const navbar = document.querySelector('.navbar');
   const toggleBtn = document.querySelector('.navbar__toggle');
   const menu = document.querySelector('.navbar__menu');
-  const navLinks = document.querySelectorAll('.navbar__link');
+  const navLinks = document.querySelectorAll('.navbar__menu a');
 
   if (!navbar) return;
 
-  let lastScrollY = window.scrollY;
   let ticking = false;
 
   const updateNavbarState = () => {
@@ -26,15 +25,7 @@ window.CyberPollitos.initNavbar = () => {
       navbar.classList.remove('is-scrolled');
     }
 
-    // Smart hide on downward scroll, reveal on upward scroll
-    const isMenuOpen = menu && menu.classList.contains('is-open');
-    if (!isMenuOpen && currentY > 180 && currentY > lastScrollY) {
-      navbar.classList.add('is-hidden');
-    } else {
-      navbar.classList.remove('is-hidden');
-    }
-
-    lastScrollY = currentY <= 0 ? 0 : currentY;
+    navbar.classList.remove("is-hidden");
     ticking = false;
   };
 
@@ -61,6 +52,7 @@ window.CyberPollitos.initNavbar = () => {
       document.body.style.overflow = open ? 'hidden' : '';
     };
 
+    matchMedia('(min-width: 921px)').addEventListener('change', e => { if(e.matches) setMenuOpen(false); });
     toggleBtn.addEventListener('click', () => {
       const nextState = !menu.classList.contains('is-open');
       setMenuOpen(nextState);

@@ -1,0 +1,15 @@
+CYBER POLLITOS — EDICIÓN FINAL
+Extrae todo el ZIP y abre index.html.
+La navegación se conserva en seis documentos, con el video y eslogan originales.
+- Servicios: filtros, ciclo de vida animado, reproducción de fases y contratación.
+- Nosotros: dirección general y Project Manager → seis especialistas de producto, tecnología
+  y atención. Selecciona cualquier integrante para leer una descripción de su
+  función. Descripciones funcionales propuestas, no currículums ni credenciales.
+- Tecnologías: pulsa una herramienta para ver su función y un ejemplo de uso.
+- Chicken: asistente informativo local. No es un modelo de IA entrenado; las
+  respuestas están limitadas a Cyber Pollitos y sus secciones.
+- Iniciar proyecto: formulario que prepara un borrador en el correo del visitante.
+- No se ha publicado en GitHub.
+
+- Transiciones discretas de página, filtros, botones, ventanas y Chicken.
+- Respeta la preferencia del sistema para reducir movimiento.

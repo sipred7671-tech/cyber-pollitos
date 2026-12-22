@@ -1,0 +1,96 @@
+/* Final interaction and surface polish. All four internal brand heroes share a centered watermark. */
+.elite .elite-watermark{position:relative;isolation:isolate;overflow:hidden}
+.elite .elite-watermark::before{content:"";position:absolute;z-index:-1;inset:-15% 0 -15%;background:url('../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png') center/contain no-repeat;filter:grayscale(1) invert(1);mix-blend-mode:screen;opacity:.12;pointer-events:none}
+.elite .elite-watermark>.container{position:relative;z-index:1}
+.elite .elite-watermark h1{text-shadow:0 2px 22px #14243c25}
+.elite .pro-projects-surface::before{display:none}
+.elite .exp-hero-grid{display:block}
+.elite .exp-about-hero .exp-hero-grid>div{max-width:790px}
+.elite .exp-philosophy{background:radial-gradient(ellipse at 85% 5%,#adc7e58c,transparent 55%),#dce5ef}
+.elite .exp-philosophy-item{border:1px solid #adc7e579;background:linear-gradient(135deg,#14243ce8,#324d70d4);backdrop-filter:blur(8px)}
+.elite .exp-philosophy-item:nth-child(2){background:linear-gradient(130deg,#adc7e5e0,#dce5ef99);border:1px solid #4d648944}
+.elite .pro-team{background:radial-gradient(ellipse at 50% 20%,#adc7e584,transparent 64%),linear-gradient(145deg,#dce5ef,#c9d8e8)}
+.elite .elite-chart{margin-top:1.6rem}
+.elite .org-person{cursor:pointer;position:relative;isolation:isolate;min-height:172px;background:linear-gradient(155deg,#eff4fac2,#dce5ef79);border:1px solid #4d648944;backdrop-filter:blur(12px);box-shadow:0 7px 22px #14243c14;transition:transform .3s,box-shadow .3s,border-color .3s;padding:.9rem}
+.elite .org-person:hover,.elite .org-person:focus-within{transform:translateY(-4px);border-color:#4d6489;box-shadow:0 12px 32px #14243c26}
+.elite .org-leader .org-person{background:linear-gradient(125deg,#14243c,#324d70);border-color:#adc7e5;box-shadow:0 15px 35px #14243c2a}
+.elite .org-pm{max-width:330px;margin:0 auto}
+.elite .org-pm .org-person{background:linear-gradient(125deg,#adc7e5e6,#dce5efd9);min-height:155px;border-color:#4d648966}
+.elite .org-stem{background:linear-gradient(180deg,#4d6489,#adc7e5);width:2px;height:22px}
+.elite .org-branches::before,.elite .org-branch::before{background:#4d6489a0}
+.elite .org-branches{gap:1rem}
+.elite .org-avatar{box-shadow:0 0 0 5px #adc7e529}
+.elite .org-branch:nth-child(2) .org-avatar{background:#4d6489;color:#eff4fa}
+.elite-person-open{display:inline-flex;gap:.3rem;align-items:center;justify-content:center;background:transparent;color:#4d6489;font-weight:800;border:0;padding:.25rem .45rem;font-size:.74rem;cursor:pointer;margin-top:.18rem;border-radius:999px;transition:background .25s,color .25s}
+.elite-person-open svg{width:13px;height:13px}
+.elite .org-leader .elite-person-open{color:#adc7e5}
+.elite-person-open:hover,.elite-person-open:focus-visible{background:#1c3150;color:#eff4fa}
+.elite .org-leader .elite-person-open:hover{background:#adc7e5;color:#1c3150}
+.elite .tech-tools li.elite-tool{position:relative;cursor:pointer;min-height:83px;display:grid;grid-template-columns:43px 1fr 24px;gap:.55rem;align-items:center;padding:.8rem .7rem}
+.elite .tech-tools li.elite-tool.is-filtered-out{display:none}
+.elite-tool-open{border:0;background:transparent;color:#4d6489;cursor:pointer;padding:.2rem;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;transition:background .25s,color .25s}
+.elite-tool-open svg{width:17px;height:17px}
+.elite .elite-tool:hover .elite-tool-open,.elite-tool-open:focus-visible{background:#1c3150;color:#eff4fa}
+.elite-dialog{border:1px solid #adc7e578;border-radius:28px;margin:auto;width:min(485px,calc(100vw - 2rem));max-height:90dvh;overflow:auto;background:#eff4fa;color:#1c3150;box-shadow:0 25px 80px #14243c69;padding:0}
+.elite-dialog::backdrop{background:#14243cbb;backdrop-filter:blur(5px)}
+.elite-dialog[open]{animation:detail-pop .24s ease-out}@keyframes detail-pop{from{opacity:.25;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.elite-dialog-inner{position:relative;padding:2rem;display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;background:radial-gradient(ellipse at 100% 0%,#adc7e58c,transparent 68%)}
+.elite-dialog-close{position:absolute;top:1rem;right:1rem;background:#dce5ef;border:1px solid #4d648943;border-radius:50%;width:38px;height:38px;font-size:1.5rem;color:#1c3150;cursor:pointer;line-height:1}
+.elite-detail-badge{display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:linear-gradient(125deg,#14243c,#4d6489);color:#eff4fa;font-size:1.15rem;font-weight:800}
+.elite-dialog h2{font-size:clamp(1.5rem,4vw,2rem);color:#1c3150;letter-spacing:-.035em;line-height:1.2}
+.elite-detail-sub{font-size:.93rem;font-weight:800;color:#4d6489!important}
+.elite-detail-desc{font-size:.94rem;line-height:1.65;color:#343f50}
+.elite-detail-skills{font-size:.8rem;padding:.75rem .9rem;background:#dce5ef;color:#1c3150;border-radius:14px;line-height:1.45;margin:.2rem 0 .35rem}
+.elite-dialog-back{padding:.64rem 1rem;border-radius:999px;background:#1c3150;border:0;color:#eff4fa;font-weight:700;cursor:pointer}
+.elite-dialog-back:hover{background:#4d6489}
+.elite #proceso .process-step__node{width:42px;height:42px;font-size:.8rem;background:#14243c;color:#adc7e5;border-color:#adc7e577}
+.elite #proceso .process-step.is-past .process-step__node{background:#4d6489;color:#eff4fa;border-color:#adc7e5}
+.elite #proceso .process-step.is-active .process-step__node{background:#adc7e5;color:#1c3150;border-color:#eff4fa;box-shadow:0 0 0 5px #adc7e530,0 0 24px #adc7e57a;transform:scale(1.13)}
+.elite #proceso .process-step:hover .process-step__node{background:#eff4fa;color:#1c3150;transform:translateY(-3px)}
+.elite #proceso .process-timeline::before,.elite #proceso .process-timeline::after{top:22px}
+.elite .exp-process-controls{gap:.7rem}
+.elite .exp-process-controls button{min-width:44px;min-height:44px;background:#adc7e518;border:1px solid #adc7e580;transition:background .25s,color .25s,transform .25s}
+.elite .exp-process-controls button:hover{transform:translateY(-2px);background:#adc7e5;color:#1c3150}
+.elite .exp-process-controls #phase-play{min-width:125px;font-weight:800;background:#adc7e5;color:#14243c;box-shadow:0 5px 20px #adc7e525}
+.elite .exp-process-controls #phase-play:hover{background:#eff4fa}
+.elite .pro-phase-track{height:4px}
+.elite .process-detail{background:linear-gradient(150deg,#14243c,#223a5c)!important;border:1px solid #adc7e54a!important}
+.elite .process-detail__deliverables{border-color:#adc7e54a;background:#adc7e514}
+.elite .elite-contact-hero{padding-bottom:1.8rem}
+.elite.page-contacto .contact-grid{grid-template-columns:1.3fr .85fr;gap:1.35rem;background:transparent}
+.elite.page-contacto .contact-form-card,.elite.page-contacto .contact-form-card:hover{background:#eff4fa!important;border:1px solid #4d648937!important;border-radius:26px!important;box-shadow:0 15px 40px #14243c14!important;padding:clamp(1rem,3vw,2rem)!important}
+.elite-form-heading{margin-bottom:1.1rem}
+.elite-form-heading h2,.elite-contact-intro h2{color:#1c3150;font-size:clamp(1.65rem,2.5vw,2.25rem);letter-spacing:-.045em;line-height:1.13;margin:.5rem 0}
+.elite-form-heading p{color:#4d6489;font-size:.9rem}
+.elite.page-contacto .contact-sidebar{background:linear-gradient(135deg,#14243c,#324d70);border-radius:26px;padding:clamp(1.1rem,2.7vw,1.9rem);color:#eff4fa}
+.elite-contact-intro{margin-bottom:1.3rem}
+.elite-contact-intro .exp-eyebrow,.elite-contact-intro p{color:#adc7e5}
+.elite-contact-intro h2{color:#eff4fa}
+.elite .contact-sidebar .contact-info-item{border-color:#adc7e53d}
+.elite .contact-sidebar .contact-info-item__label,.elite .contact-sidebar .contact-info-item__note{color:#adc7e5}
+.elite .contact-sidebar .contact-info-item__value,.elite .contact-sidebar .contact-channels__title,.elite .contact-sidebar a{color:#eff4fa}
+.elite .contact-sidebar .contact-info-item__icon{background:#adc7e525;color:#adc7e5;border-color:#adc7e55b}
+.elite .contact-sidebar .contact-info-card{margin:0}
+.elite .contact-sidebar .contact-channels a{border-color:#adc7e562;color:#eff4fa}
+.elite .contact-sidebar .contact-channels a:hover{background:#adc7e5;color:#1c3150}
+.elite .contact-form-help{color:#4d6489}
+.elite .contact-form-card .btn--primary{padding:.78rem 1.3rem;box-shadow:0 7px 22px #14243c24}
+.chicken-widget{z-index:150}
+.chicken-launch{padding:.34rem .75rem .34rem .3rem}
+.chicken-launch svg{width:46px;height:46px;filter:drop-shadow(0 2px 2px #14243c55)}
+.chicken-launch>i{background:#adc7e5}
+.chicken-bubble{position:absolute;right:0;bottom:66px;background:#eff4fa;color:#1c3150;border:1px solid #4d64894a;border-radius:17px 17px 4px 17px;box-shadow:0 6px 20px #14243c20;padding:.7rem .9rem;min-width:166px;text-align:left;cursor:pointer;transition:transform .25s,opacity .25s;animation:chicken-enter .5s ease-out}
+.chicken-bubble b,.chicken-bubble span{display:block;line-height:1.3}
+.chicken-bubble b{font-size:.85rem}
+.chicken-bubble span{font-size:.76rem;color:#4d6489;margin-top:.18rem}
+.chicken-bubble:hover{transform:translateY(-2px)}
+.chicken-widget.is-chat-open .chicken-bubble{display:none}
+.chicken-panel{bottom:68px}
+.chicken-head .chicken-icon svg{width:42px;height:42px}
+.elite .scroll-top-btn{bottom:145px;right:25px}
+@media(max-width:920px){.elite.page-contacto .contact-grid{grid-template-columns:1fr}.elite .tech-tools li.elite-tool{grid-template-columns:35px 1fr 21px;padding:.7rem .6rem}.elite .org-person{min-height:185px}}
+@media(max-width:640px){.elite .elite-watermark::before{opacity:.1;inset:0 0 0 0;background-size:auto 90%}.elite .org-branches{gap:1rem;max-width:350px}.elite .org-person{min-height:0;padding:1rem}.elite .org-pm{max-width:350px}.elite .tech-tools li.elite-tool{grid-template-columns:30px 1fr;gap:.3rem;padding:.65rem .45rem}.elite-tool-open{grid-column:2;min-height:22px;justify-self:start}.elite .tech-tools li.elite-tool .tech-icon{width:30px;height:30px}.elite .tech-tools li.elite-tool h3{font-size:.8rem}.elite .tech-tools li.elite-tool p{font-size:.7rem}.elite-dialog-inner{padding:1.4rem}.elite .chicken-launch svg{width:39px;height:39px}.chicken-bubble{bottom:57px;padding:.55rem .7rem;min-width:145px}.chicken-bubble b{font-size:.76rem}.chicken-bubble span{font-size:.68rem}.chicken-panel{bottom:60px}.elite .scroll-top-btn{bottom:130px;right:16px}}
+@media(prefers-reduced-motion:reduce){.elite *,.elite *::before,.elite *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* A discreet invitation appears near Chicken and returns when the icon is hovered or focused. */
+@media(min-width:641px){.chicken-bubble{right:calc(100% + .6rem);bottom:5px;border-radius:17px 17px 4px 17px}}
+.chicken-widget.hint-dismissed:not(:hover):not(:focus-within) .chicken-bubble{visibility:hidden;opacity:0}

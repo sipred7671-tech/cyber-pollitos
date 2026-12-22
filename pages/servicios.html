@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../css/variables.css?v=blue-2">
   <link rel="stylesheet" href="../css/global.css?v=blue-2">
@@ -19,8 +19,17 @@
   <link rel="stylesheet" href="../css/footer.css">
   <link rel="stylesheet" href="../css/animations.css">
   <link rel="stylesheet" href="../css/responsive.css">
+<link rel="stylesheet" href="../css/compact.css">
+<link rel="stylesheet" href="../css/multipagina.css">
+<link rel="stylesheet" href="../css/flow.css">
+<link rel="stylesheet" href="../css/experience.css">
+<link rel="stylesheet" href="../css/impacto.css">
+<link rel="stylesheet" href="../css/pro.css">
+<link rel="stylesheet" href="../css/elite.css">
+<link rel="stylesheet" href="../css/distincion.css">
+<link rel="stylesheet" href="../css/transiciones.css">
 </head>
-<body>
+<body class="compact-subpage page-servicios flow experience impacto pro elite">
   <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
   <div id="preloader" class="preloader" aria-hidden="true">
@@ -37,274 +46,312 @@
       <a href="../index.html" class="navbar__brand" aria-label="Inicio Cyber Pollitos">
         <img src="../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png" alt="Cyber Pollitos" class="navbar__logo" width="69" height="52">
         <div class="navbar__brand-text">
-          <span class="navbar__brand-name">Cyber Pollitos</span>
+          <span class="navbar__brand-name">Cyber <span>Pollitos</span></span>
           <span class="navbar__brand-tag">PMO &amp; Software</span>
         </div>
       </a>
+
       <button class="navbar__toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primary-navigation">
-        <span></span><span></span><span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
-      <nav id="primary-navigation" class="navbar__menu" aria-label="Navegación principal">
-        <ul class="navbar__links">
-          <li><a href="../index.html" class="navbar__link">Inicio</a></li>
-          <li><a href="nosotros.html" class="navbar__link">Nosotros</a></li>
-          <li><a href="servicios.html" class="navbar__link is-active">Servicios</a></li>
-          <li><a href="../index.html#tecnologias" class="navbar__link">Tecnologías</a></li>
-          <li><a href="../index.html#portafolio" class="navbar__link">Ejemplos</a></li>
-          <li><a href="contacto.html" class="navbar__link">Contacto</a></li>
-        </ul>
-        <div class="navbar__actions">
-          <a href="contacto.html" class="btn btn--primary navbar__cta">Solicitar Consultoría</a>
-        </div>
-      </nav>
-    </div>
+
+      <nav id="primary-navigation" class="navbar__menu" aria-label="Navegación principal"><ul class="navbar__links">
+<li><a class="navbar__link" href="../index.html">Inicio</a></li>
+<li><a class="navbar__link is-active" href="servicios.html" aria-current="page">Servicios</a></li>
+<li><a class="navbar__link" href="proyectos.html">Proyectos</a></li>
+<li><a class="navbar__link" href="nosotros.html">Nosotros</a></li>
+<li><a class="navbar__link" href="tecnologias.html">Tecnologías</a></li>
+</ul>
+<div class="navbar__actions"><a class="nav-cta" href="contacto.html">Iniciar proyecto <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></a></div></nav>
+</div>
   </header>
 
-  <main id="main-content">
-    <section class="page-hero">
+  <main id="main-content" class="brand-canvas">
+    <section class="page-hero flow-page-hero impact-services-hero">
       <div class="container">
         <nav class="page-hero__breadcrumb" aria-label="Ruta de navegación">
           <a href="../index.html">Inicio</a><span aria-hidden="true">/</span><span>Servicios</span>
         </nav>
-        <h1 class="page-hero__title">Servicios de <span class="text-accent">gestión de proyectos</span></h1>
-        <p class="page-hero__desc">
-          Consulta los 12 servicios, desde la evaluación inicial hasta el cierre. Cada ficha explica qué trabajo realizamos y qué entregables puedes esperar.
-        </p>
-        <div class="info-page-links">
-          <a class="btn btn--secondary" href="#catalogo">Ver catálogo</a>
-          <a class="btn btn--secondary" href="#paquetes">Comparar paquetes</a>
-          <a class="btn btn--secondary" href="#contratacion">Cómo contratar</a>
+        <h1 class="page-hero__title">Gestiona tu proyecto <span class="text-accent">con claridad.</span>
+</h1>
+        <p class="page-hero__desc">Explora nuestras soluciones por área. Doce servicios para organizar cada etapa de tu proyecto.</p>
         </div>
-      </div>
     </section>
 
     <section id="catalogo" class="section">
       <div class="container">
-        <div class="services-filter reveal" role="group" aria-label="Filtrar servicios">
-          <button type="button" class="services-filter__btn is-active" data-filter="all">Todos (12)</button>
-          <button type="button" class="services-filter__btn" data-filter="planeacion">Estrategia y Planeación</button>
-          <button type="button" class="services-filter__btn" data-filter="estimacion">Estimación y Recursos</button>
-          <button type="button" class="services-filter__btn" data-filter="control">Control, Riesgos y Cierre</button>
-        </div>
+        <div class="services-filter" role="group" aria-label="Filtrar servicios">
+          <button type="button" class="services-filter__btn is-active" data-filter="planeacion" aria-pressed="true">Planeación (3)</button>
+          <button type="button" class="services-filter__btn" data-filter="estimacion" aria-pressed="false">Estimación y recursos (4)</button>
+          <button type="button" class="services-filter__btn" data-filter="control" aria-pressed="false">Control y cierre (5)</button>
+        <button type="button" class="services-filter__btn" data-filter="all" aria-pressed="false">Todos (12)</button>
+          </div>
 
-        <div class="services-grid">
-          <article class="glass-card service-card reveal" data-category="planeacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div><span class="service-card__code">SRV-01</span></div>
+        <p class="exp-filter-meta" id="service-count" aria-live="polite">3 servicios disponibles</p>
+<div class="services-grid">
+          <article class="glass-card service-card" data-category="planeacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><path d="M17.5 14v7M14 17.5h7"></path></svg></div>
+<span class="service-card__code">SRV-01</span>
+</div>
             <h2 class="service-card__title">Consultoría para la gestión de proyectos de software</h2>
             <p class="service-card__desc">Evalúa la viabilidad de una iniciativa antes de comprometer presupuesto y equipo.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-01" data-modal-title="Consultoría para la gestión de proyectos de software" data-modal-desc="Comparamos alternativas según su rentabilidad, impacto y valor para la organización." data-modal-items="Matriz ponderada de selección|Evaluación de viabilidad|Recomendación de proyecto">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-01" data-modal-title="Consultoría para la gestión de proyectos de software" data-modal-desc="Comparamos alternativas según su rentabilidad, impacto y valor para la organización." data-modal-items="Matriz ponderada de selección|Evaluación de viabilidad|Recomendación de proyecto">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="planeacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><span class="service-card__code">SRV-02</span></div>
+          <article class="glass-card service-card" data-category="planeacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4"></circle></svg></div>
+<span class="service-card__code">SRV-02</span>
+</div>
             <h2 class="service-card__title">Definición del alcance del proyecto</h2>
             <p class="service-card__desc">Acuerda qué debe resolver el sistema, qué se entregará y cómo se aceptará.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-02" data-modal-title="Definición del alcance del proyecto" data-modal-desc="Levantamos requisitos, delimitamos exclusiones e identificamos restricciones con las personas responsables del proyecto." data-modal-items="Acta constitutiva alineada a PMBOK|Requisitos y exclusiones|Criterios de aceptación">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-02" data-modal-title="Definición del alcance del proyecto" data-modal-desc="Levantamos requisitos, delimitamos exclusiones e identificamos restricciones con las personas responsables del proyecto." data-modal-items="Acta constitutiva alineada a PMBOK|Requisitos y exclusiones|Criterios de aceptación">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="planeacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg></div><span class="service-card__code">SRV-03</span></div>
+          <article class="glass-card service-card" data-category="planeacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 10h18"></path></svg></div>
+<span class="service-card__code">SRV-03</span>
+</div>
             <h2 class="service-card__title">Planificación de proyectos de software</h2>
             <p class="service-card__desc">Organiza las actividades, dependencias e hitos del proyecto en un calendario.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-03" data-modal-title="Planificación de proyectos de software" data-modal-desc="Desglosamos el trabajo con una EDT, identificamos la ruta crítica y acordamos fechas de entrega." data-modal-items="Plan del proyecto|Diagrama de Gantt|Ruta crítica">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-03" data-modal-title="Planificación de proyectos de software" data-modal-desc="Desglosamos el trabajo con una EDT, identificamos la ruta crítica y acordamos fechas de entrega." data-modal-items="Plan del proyecto|Diagrama de Gantt|Ruta crítica">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="estimacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M4 15l4-4 4 3 6-7"/></svg></div><span class="service-card__code">SRV-04</span></div>
+          <article class="glass-card service-card" data-category="estimacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M4 15l4-4 4 3 6-7"></path></svg></div>
+<span class="service-card__code">SRV-04</span>
+</div>
             <h2 class="service-card__title">Estimación de puntos de función</h2>
             <p class="service-card__desc">Mide el tamaño funcional del software a partir de lo que necesita el usuario.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-04" data-modal-title="Estimación de puntos de función" data-modal-desc="Aplicamos lineamientos IFPUG para identificar y clasificar las funciones de datos y de transacción." data-modal-items="Reporte de puntos de función|Inventario de funciones|Registro de supuestos y ajustes">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-04" data-modal-title="Estimación de puntos de función" data-modal-desc="Aplicamos lineamientos IFPUG para identificar y clasificar las funciones de datos y de transacción." data-modal-items="Reporte de puntos de función|Inventario de funciones|Registro de supuestos y ajustes">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="estimacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2"/></svg></div><span class="service-card__code">SRV-05</span></div>
+          <article class="glass-card service-card" data-category="estimacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l3 2"></path></svg></div>
+<span class="service-card__code">SRV-05</span>
+</div>
             <h2 class="service-card__title">Estimación de tiempos</h2>
             <p class="service-card__desc">Calcula el esfuerzo y la duración del desarrollo según su alcance y complejidad.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-05" data-modal-title="Estimación de tiempos" data-modal-desc="Usamos el tamaño funcional como base y aplicamos técnicas como PERT para considerar distintos escenarios." data-modal-items="Informe de estimación|Cálculo de esfuerzo y duración|Supuestos y escenarios de entrega">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-05" data-modal-title="Estimación de tiempos" data-modal-desc="Usamos el tamaño funcional como base y aplicamos técnicas como PERT para considerar distintos escenarios." data-modal-items="Informe de estimación|Cálculo de esfuerzo y duración|Supuestos y escenarios de entrega">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="estimacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg></div><span class="service-card__code">SRV-06</span></div>
+          <article class="glass-card service-card" data-category="estimacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="3"></circle></svg></div>
+<span class="service-card__code">SRV-06</span>
+</div>
             <h2 class="service-card__title">Estimación y administración de costos</h2>
             <p class="service-card__desc">Formula un presupuesto por fase, actividad y recurso para controlar el gasto.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-06" data-modal-title="Estimación y administración de costos" data-modal-desc="Relacionamos el tamaño funcional con el esfuerzo, los perfiles necesarios y los costos operativos." data-modal-items="Presupuesto detallado|Desglose por fase y recurso|Registro de variaciones">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-06" data-modal-title="Estimación y administración de costos" data-modal-desc="Relacionamos el tamaño funcional con el esfuerzo, los perfiles necesarios y los costos operativos." data-modal-items="Presupuesto detallado|Desglose por fase y recurso|Registro de variaciones">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="estimacion">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><span class="service-card__code">SRV-07</span></div>
+          <article class="glass-card service-card" data-category="estimacion" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg></div>
+<span class="service-card__code">SRV-07</span>
+</div>
             <h2 class="service-card__title">Gestión de recursos humanos y tecnológicos</h2>
             <p class="service-card__desc">Define quién participa, qué responsabilidades asume y qué herramientas necesita.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-07" data-modal-title="Gestión de recursos humanos y tecnológicos" data-modal-desc="Asignamos roles, revisamos la capacidad del equipo y organizamos el uso de infraestructura y licencias." data-modal-items="Organigrama del proyecto|Matriz RACI|Plan de recursos">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-07" data-modal-title="Gestión de recursos humanos y tecnológicos" data-modal-desc="Asignamos roles, revisamos la capacidad del equipo y organizamos el uso de infraestructura y licencias." data-modal-items="Organigrama del proyecto|Matriz RACI|Plan de recursos">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="control">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><span class="service-card__code">SRV-08</span></div>
+          <article class="glass-card service-card" data-category="control" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+<span class="service-card__code">SRV-08</span>
+</div>
             <h2 class="service-card__title">Seguimiento y monitoreo de proyectos</h2>
             <p class="service-card__desc">Compara avances, tiempos y costos con el plan para detectar desviaciones.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-08" data-modal-title="Seguimiento y monitoreo de proyectos" data-modal-desc="Revisamos indicadores como SPI y CPI cuando se utiliza valor ganado y acordamos acciones de seguimiento." data-modal-items="Tablero de indicadores|Reportes periódicos|Registro de acciones de seguimiento">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-08" data-modal-title="Seguimiento y monitoreo de proyectos" data-modal-desc="Revisamos indicadores como SPI y CPI cuando se utiliza valor ganado y acordamos acciones de seguimiento." data-modal-items="Tablero de indicadores|Reportes periódicos|Registro de acciones de seguimiento">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="control">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><span class="service-card__code">SRV-09</span></div>
+          <article class="glass-card service-card" data-category="control" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+<span class="service-card__code">SRV-09</span>
+</div>
             <h2 class="service-card__title">Gestión de riesgos</h2>
             <p class="service-card__desc">Identifica problemas potenciales y acuerda cómo responder antes de que afecten el proyecto.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-09" data-modal-title="Gestión de riesgos" data-modal-desc="Priorizamos los riesgos por probabilidad e impacto y asignamos responsables para su seguimiento." data-modal-items="Matriz de riesgos|Plan de respuesta|Responsables y acciones de mitigación">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-09" data-modal-title="Gestión de riesgos" data-modal-desc="Priorizamos los riesgos por probabilidad e impacto y asignamos responsables para su seguimiento." data-modal-items="Matriz de riesgos|Plan de respuesta|Responsables y acciones de mitigación">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="control">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><span class="service-card__code">SRV-10</span></div>
+          <article class="glass-card service-card" data-category="control" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"></path><circle cx="12" cy="12" r="9"></circle></svg></div>
+<span class="service-card__code">SRV-10</span>
+</div>
             <h2 class="service-card__title">Gestión de calidad del proyecto</h2>
             <p class="service-card__desc">Define cómo evaluar si el software cumple sus requisitos y criterios de aceptación.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-10" data-modal-title="Gestión de calidad del proyecto" data-modal-desc="Diseñamos controles y listas de verificación con criterios de calidad adecuados al proyecto, con ISO/IEC 25010 como referencia." data-modal-items="Plan de calidad|Listas de verificación de pruebas|Registro de hallazgos">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-10" data-modal-title="Gestión de calidad del proyecto" data-modal-desc="Diseñamos controles y listas de verificación con criterios de calidad adecuados al proyecto, con ISO/IEC 25010 como referencia." data-modal-items="Plan de calidad|Listas de verificación de pruebas|Registro de hallazgos">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="control">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 3h5v5M4 20L21 3"/></svg></div><span class="service-card__code">SRV-11</span></div>
+          <article class="glass-card service-card" data-category="control" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 3h5v5M4 20L21 3"></path></svg></div>
+<span class="service-card__code">SRV-11</span>
+</div>
             <h2 class="service-card__title">Control de cambios y desviaciones</h2>
             <p class="service-card__desc">Evalúa el impacto de cada cambio en el alcance, el cronograma y el presupuesto.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-11" data-modal-title="Control de cambios y desviaciones" data-modal-desc="Registramos las solicitudes y documentamos decisiones, responsables y acciones correctivas." data-modal-items="Registro de solicitudes de cambio (RFC)|Análisis de impacto|Registro de decisiones y acciones">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-11" data-modal-title="Control de cambios y desviaciones" data-modal-desc="Registramos las solicitudes y documentamos decisiones, responsables y acciones correctivas." data-modal-items="Registro de solicitudes de cambio (RFC)|Análisis de impacto|Registro de decisiones y acciones">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
 
-          <article class="glass-card service-card reveal" data-category="control">
-            <div class="service-card__top"><div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M9 15l2 2 4-4"/></svg></div><span class="service-card__code">SRV-12</span></div>
+          <article class="glass-card service-card" data-category="control" data-fade="">
+            <div class="service-card__top">
+<div class="service-card__icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M9 15l2 2 4-4"></path></svg></div>
+<span class="service-card__code">SRV-12</span>
+</div>
             <h2 class="service-card__title">Auditoría, evaluación y cierre de proyectos</h2>
             <p class="service-card__desc">Verifica los entregables, documenta lo aprendido y formaliza el cierre.</p>
-            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-12" data-modal-title="Auditoría, evaluación y cierre de proyectos" data-modal-desc="Revisamos el cumplimiento de requisitos y coordinamos la entrega de documentación y la transferencia operativa." data-modal-items="Informe de evaluación|Acta de cierre|Documentación de transferencia">Más información →</button></div>
+            <div class="service-card__footer"><button type="button" class="btn btn--ghost" data-modal-eyebrow="SRV-12" data-modal-title="Auditoría, evaluación y cierre de proyectos" data-modal-desc="Revisamos el cumplimiento de requisitos y coordinamos la entrega de documentación y la transferencia operativa." data-modal-items="Informe de evaluación|Acta de cierre|Documentación de transferencia">Ver detalles <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--surface" aria-labelledby="process-heading">
+    <section id="proceso" class="section section--surface" aria-labelledby="process-heading">
       <div class="container">
-        <div class="section-header section-header--center reveal">
-          <span class="section-eyebrow">Ciclo de Vida</span>
-          <h2 id="process-heading" class="section-title">Proceso de <span class="text-accent">Trabajo</span></h2>
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Metodología integral</span>
+          <h2 id="process-heading" class="section-title">Ciclo de vida <span class="text-accent">del proyecto.</span>
+</h2>
         </div>
 
         <div class="process-wrapper">
-          <div class="process-timeline reveal" role="tablist" aria-label="Fases del proceso">
-            <button type="button" class="process-step is-active" role="tab"><span class="process-step__node">01</span><span class="process-step__label">Análisis</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">02</span><span class="process-step__label">Planeación</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">03</span><span class="process-step__label">Diseño</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">04</span><span class="process-step__label">Gestión</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">05</span><span class="process-step__label">Desarrollo</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">06</span><span class="process-step__label">Seguimiento</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">07</span><span class="process-step__label">Implementación</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">08</span><span class="process-step__label">Entrega</span></button>
-            <button type="button" class="process-step" role="tab"><span class="process-step__node">09</span><span class="process-step__label">Cierre del Proyecto</span></button>
+          <div class="exp-process-status">
+<span>CADA ETAPA CUENTA</span><span id="timeline-position">01 / 09</span>
+</div>
+<div class="process-timeline" role="tablist" aria-label="Nueve fases del proceso de trabajo">
+            <button type="button" class="process-step is-active" role="tab" id="phase-tab-1" aria-controls="process-detail" aria-selected="true" tabindex="0"><span class="process-step__node">01</span><span class="process-step__label">Diagnóstico</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-2" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">02</span><span class="process-step__label">Planeación</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-3" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">03</span><span class="process-step__label">Diseño</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-4" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">04</span><span class="process-step__label">Gestión</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-5" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">05</span><span class="process-step__label">Desarrollo</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-6" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">06</span><span class="process-step__label">Seguimiento</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-7" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">07</span><span class="process-step__label">Implementación</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-8" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">08</span><span class="process-step__label">Entrega</span></button>
+            <button type="button" class="process-step" role="tab" id="phase-tab-9" aria-controls="process-detail" aria-selected="false" tabindex="-1"><span class="process-step__node">09</span><span class="process-step__label">Cierre</span></button>
           </div>
 
-          <article id="process-detail" class="glass-card process-detail reveal" role="tabpanel" aria-live="polite">
+          <div class="exp-process-controls">
+<button type="button" id="phase-prev" aria-label="Fase anterior"><span aria-hidden="true">←</span></button><button type="button" id="phase-play" aria-label="Reproducir ciclo de trabajo"><span aria-hidden="true">▶</span><span>Reproducir</span></button><button type="button" id="phase-next" aria-label="Fase siguiente"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"></path></svg></button>
+</div>
+<div class="pro-phase-status">
+<div class="pro-phase-track" aria-hidden="true"><div class="pro-phase-fill" id="phase-meter"></div></div>
+<p id="phase-state">Selecciona una fase o reproduce el ciclo.</p>
+</div>
+<article id="process-detail" class="glass-card process-detail" role="tabpanel" aria-live="off" data-fade="" aria-labelledby="phase-tab-1">
             <div>
               <div class="process-detail__phase">FASE 01 / 09</div>
               <h3 class="process-detail__title">Análisis Estratégico y Viabilidad</h3>
-              <p class="process-detail__desc"></p>
+              <p class="process-detail__desc">Evaluamos el contexto y los objetivos del proyecto antes de comenzar.</p>
             </div>
             <div class="process-detail__deliverables">
               <h4>Entregables Clave de la Fase</h4>
-              <ul class="process-detail__list"></ul>
+              <ul class="process-detail__list"><li>Diagnóstico inicial</li></ul>
             </div>
           </article>
         </div>
       </div>
     </section>
-    <section id="paquetes" class="section section--surface" aria-labelledby="paquetes-heading">
-      <div class="container">
-        <div class="section-header section-header--split reveal">
-          <h2 id="paquetes-heading" class="section-title">Paquetes de <span class="text-accent">consultoría</span></h2>
-          <p class="section-subtitle">Puedes contratar por servicio o elegir un paquete según la etapa de tu proyecto.</p>
-        </div>
-        <div class="info-grid">
-          <article class="glass-card info-card reveal">
+    <section class="impact-more" aria-labelledby="more-heading"><div class="container">
+<div class="impact-more-heading">
+<div>
+<span class="exp-eyebrow">PLANEA EL SIGUIENTE PASO</span><h2 id="more-heading">Trabajemos juntos.</h2>
+</div>
+<a href="contacto.html" class="flow-button">Iniciar proyecto <span aria-hidden="true">→</span></a>
+</div>
+<div class="impact-disclosures">
+<details class="impact-detail" id="paquetes"><summary><span><strong>Paquetes de consultoría</strong><small>Esencial · Profesional · Integral PMO</small></span><i aria-hidden="true">+</i></summary><div class="impact-detail-body">
+<div class="info-grid">
+          <article class="glass-card info-card" data-fade="">
             <h3>Esencial</h3>
             <p>Para iniciar un desarrollo. Incluye consultoría inicial, definición del alcance, planificación y estimación de puntos de función.</p>
           </article>
-          <article class="glass-card info-card reveal">
+          <article class="glass-card info-card" data-fade="">
             <h3>Profesional</h3>
             <p>Para ordenar un proyecto en marcha. Incluye alcance, planificación, estimación de tiempos y costos, gestión de recursos y seguimiento.</p>
           </article>
-          <article class="glass-card info-card reveal">
+          <article class="glass-card info-card" data-fade="">
             <h3>Integral PMO</h3>
             <p>Acompañamiento de principio a fin con los 12 servicios, incluidos gestión de riesgos, calidad, control de cambios y cierre.</p>
           </article>
         </div>
-        <p class="info-grid__action reveal"><a href="contacto.html" class="btn btn--primary">Solicitar una cotización</a></p>
-      </div>
-    </section>
-
-    <section id="modalidades" class="section" aria-labelledby="modalidades-heading">
-      <div class="container">
-        <div class="section-header section-header--split reveal">
-          <h2 id="modalidades-heading" class="section-title">Modalidades de <span class="text-accent">atención</span></h2>
-          <p class="section-subtitle">Acordamos con tu equipo la modalidad según las actividades del proyecto y los recursos disponibles.</p>
-        </div>
-        <div class="info-grid">
-          <article class="glass-card info-card reveal">
+        <p class="info-grid__action"><a href="contacto.html" class="btn btn--primary">Solicitar una cotización</a></p>
+      </div></details><details class="impact-detail" id="modalidades"><summary><span><strong>Modalidades de atención</strong><small>Presencial · Remota · Híbrida</small></span><i aria-hidden="true">+</i></summary><div class="impact-detail-body">
+<div class="info-grid">
+          <article class="glass-card info-card" data-fade="">
             <h3>Presencial</h3>
             <p>Sesiones en un lugar acordado en Ciudad de México para levantar requisitos, revisar avances o impartir talleres.</p>
           </article>
-          <article class="glass-card info-card reveal">
+          <article class="glass-card info-card" data-fade="">
             <h3>Remota</h3>
             <p>Reuniones virtuales, tableros compartidos y entregas digitales durante el proyecto.</p>
           </article>
-          <article class="glass-card info-card reveal">
+          <article class="glass-card info-card" data-fade="">
             <h3>Híbrida</h3>
             <p>Sesiones presenciales en momentos clave y seguimiento remoto entre reuniones.</p>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section id="contratacion" class="section section--surface" aria-labelledby="contratacion-heading">
-      <div class="container">
-        <div class="section-header section-header--split reveal">
-          <h2 id="contratacion-heading" class="section-title">Cómo <span class="text-accent">contratar</span></h2>
-          <p class="section-subtitle">El proceso va desde la primera consulta hasta la entrega de los resultados acordados.</p>
-        </div>
-        <ol class="info-grid">
-          <li class="glass-card info-card reveal">
+      </div></details><details class="impact-detail" id="contratacion"><summary><span><strong>Cómo contratar</strong><small>De la consulta inicial a la entrega</small></span><i aria-hidden="true">+</i></summary><div class="impact-detail-body">
+<ol class="info-grid">
+          <li class="glass-card info-card">
             <h3 class="info-card__step" data-step="01">Primer contacto</h3>
             <p>Cuéntanos qué necesitas por correo, por teléfono o desde la página de contacto.</p>
           </li>
-          <li class="glass-card info-card reveal">
+          <li class="glass-card info-card">
             <h3 class="info-card__step" data-step="02">Diagnóstico inicial</h3>
             <p>Revisamos objetivos, alcance preliminar, restricciones y estado del proyecto.</p>
           </li>
-          <li class="glass-card info-card reveal">
+          <li class="glass-card info-card">
             <h3 class="info-card__step" data-step="03">Propuesta y cotización</h3>
             <p>Presentamos los servicios, la modalidad, el cronograma y el costo estimado.</p>
           </li>
-          <li class="glass-card info-card reveal">
+          <li class="glass-card info-card">
             <h3 class="info-card__step" data-step="04">Formalización</h3>
             <p>Acordamos el alcance y los entregables en un contrato o carta de alcance junto con un acuerdo de confidencialidad.</p>
           </li>
-          <li class="glass-card info-card reveal">
+          <li class="glass-card info-card">
             <h3 class="info-card__step" data-step="05">Ejecución y seguimiento</h3>
             <p>Trabajamos por fases con entregables, reuniones de revisión y reportes de avance.</p>
           </li>
-          <li class="glass-card info-card reveal">
+          <li class="glass-card info-card">
             <h3 class="info-card__step" data-step="06">Evaluación y cierre</h3>
             <p>Validamos los resultados, entregamos la documentación final y formalizamos el cierre.</p>
           </li>
         </ol>
-      </div>
-    </section>
-  </main>
+      </div></details>
+</div>
+</div></section></main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer__bottom">
-        <p>© <span id="current-year">2026</span> Cyber Pollitos. Todos los derechos reservados.</p>
-        <div class="footer__legal">
-          <a href="contacto.html">Solicitar Consultoría</a>
-          <a href="../index.html">Volver al Inicio</a>
-        </div>
-      </div>
+  <footer class="site-footer"><div class="container site-footer__grid">
+    <div class="site-footer__brand">
+<a href="../index.html"><img src="../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png" alt="Cyber Pollitos" width="69" height="52"></a><strong>Cyber Pollitos</strong><p>Nido de grandes proyectos.</p>
+</div>
+    <nav aria-label="Navegación del pie"><h2>Explora</h2>
+<ul>
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="proyectos.html">Proyectos</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="tecnologias.html">Tecnologías</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul></nav>
+    <div>
+<h2>Contacto</h2>
+<ul>
+<li><a href="mailto:sipred7671@gmail.com">sipred7671@gmail.com</a></li>
+<li><a href="tel:+525620042005">+52 56 2004 2005</a></li>
+<li><a href="https://www.instagram.com/cyber_pollitos/">@cyber_pollitos</a></li>
+</ul>
+</div>
     </div>
-  </footer>
-
-  <div id="cp-detail-modal" class="cp-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+<div class="container site-footer__bottom">© <span id="current-year">2026</span> Cyber Pollitos · Todos los derechos reservados.</div></footer><div id="cp-detail-modal" class="cp-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
     <div class="cp-modal__dialog">
       <div class="cp-modal__header">
         <div>
@@ -320,12 +367,18 @@
   </div>
 
   <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Volver al inicio">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 15l-6-6-6 6"/></svg>
+    <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 15l-6-6-6 6"></path></svg>
   </button>
 
   <script defer src="../js/navbar.js"></script>
   <script defer src="../js/animations.js"></script>
   <script defer src="../js/scroll.js"></script>
   <script defer src="../js/main.js"></script>
+<script defer src="../js/compact-filter.js"></script>
+<script defer src="../js/flow.js"></script>
+<script defer src="../js/experience.js"></script>
+<script defer src="../js/impacto.js"></script>
+<script defer src="../js/chicken.js"></script>
+<script defer src="../js/transiciones.js"></script>
 </body>
 </html>

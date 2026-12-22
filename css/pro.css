@@ -1,0 +1,110 @@
+/* Edición Pro · Sora + Manrope · Cyber Pollitos original navy and steel palette. */
+:root{--cp-font-display:'Sora','Segoe UI',system-ui,sans-serif;--cp-font-body:'Manrope','Segoe UI',system-ui,sans-serif}
+.pro{font-family:var(--cp-font-body);--cp-bg-primary:#dce5ef;--cp-bg-surface:#d5dfeb}
+.pro .navbar__brand-name{font-family:var(--cp-font-display);font-weight:700}
+.pro h1,.pro h2,.pro h3{font-family:var(--cp-font-display)}
+.pro .flow-hero h1.pro-slogan{font-family:var(--cp-font-display);font-weight:700;letter-spacing:-.075em;line-height:1.01;font-size:clamp(3.25rem,6.65vw,6.3rem)}
+.pro .pro-slogan span{font-weight:700;color:#adc7e5}
+.pro .flow-hero p{font-size:1.02rem;line-height:1.62;font-weight:500}
+.pro .flow-hero__copy .flow-kicker{letter-spacing:.13em}
+.pro .flow-page-hero{background:radial-gradient(ellipse at 90% 25%,#4d648952,transparent 58%),linear-gradient(135deg,#14243c,#1c3150);color:#eff4fa;padding-bottom:2.4rem}
+.pro .flow-page-hero h1{color:#eff4fa;font-weight:600;letter-spacing:-.055em;font-size:clamp(2.3rem,4.5vw,3.95rem)}
+.pro .flow-page-hero .text-accent,.pro .flow-page-hero h1 span{color:#adc7e5}
+.pro .flow-page-hero .page-hero__desc,.pro .flow-page-hero p{color:#dce5ef}
+.pro .flow-page-hero .page-hero__breadcrumb,.pro .flow-page-hero .page-hero__breadcrumb a:hover,.pro .flow-page-hero .exp-eyebrow{color:#adc7e5}
+.pro .flow-page-hero .exp-inline{color:#eff4fa}
+.pro .impact-services-hero{padding-bottom:1.75rem}
+.pro #catalogo{background:linear-gradient(145deg,#d2dfed,#e4eaf1);padding:1.3rem 0 1.9rem}
+.pro .service-card:not(.is-filtered-out){background:#e4eaf1;border-color:#4d64893c;box-shadow:0 5px 15px #1c31500b}
+.pro .service-card:not(.is-filtered-out):hover{background:#dce5ef;border-color:#4d648988}
+.pro .services-filter__btn,.pro .tech-filters button{font-weight:700}
+.pro #proceso{background:radial-gradient(ellipse at 80% 15%,#4d648957,transparent 60%),#1c3150}
+.pro #proceso .section-title{font-weight:600;letter-spacing:-.055em}
+.pro .process-step__node{font-family:var(--cp-font-display)}
+.pro .process-step.is-active .process-step__node{box-shadow:0 0 0 5px #adc7e530,0 0 24px #adc7e544}
+.pro-phase-status{max-width:520px;margin:0 auto .2rem;width:100%;text-align:center}
+.pro-phase-track{width:100%;height:3px;border-radius:999px;background:#adc7e53b;overflow:hidden}
+.pro-phase-fill{height:100%;width:0;background:#adc7e5;border-radius:999px}
+.pro-phase-fill.running{animation:pro-phase-time 5s linear forwards}@keyframes pro-phase-time{from{width:0}to{width:100%}}
+.pro-phase-status p{font-size:.7rem;letter-spacing:.02em;color:#adc7e5;margin:.4rem 0 .25rem}
+.pro .process-detail__title{font-family:var(--cp-font-display);font-size:clamp(1.3rem,2vw,1.65rem)}
+.pro .pro-projects-surface{position:relative;isolation:isolate;background:radial-gradient(ellipse at 85% 5%,#adc7e58c,transparent 52%),linear-gradient(170deg,#d5e0ed,#e4eaf1 64%)}
+.pro .pro-projects-surface::before{content:"";position:absolute;z-index:-1;right:0;top:0;width:min(36vw,440px);height:370px;background:url('../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png') center/contain no-repeat;mix-blend-mode:multiply;opacity:.05;pointer-events:none}
+.pro .portfolio-feature{border:1px solid #adc7e544!important;background:linear-gradient(135deg,#14243c,#324c6f);padding:clamp(1.2rem,3.4vw,2.5rem);border-radius:30px;color:#eff4fa;box-shadow:0 20px 50px #14243c27}
+.pro .portfolio-feature .portfolio-card__title{color:#eff4fa;font-size:clamp(2.3rem,4.4vw,4rem);font-weight:600}
+.pro .portfolio-feature p,.pro .portfolio-feature .portfolio-card__media a{color:#dce5ef}
+.pro .portfolio-feature .portfolio-card__client,.pro .portfolio-feature .portfolio-feature__link{color:#adc7e5}
+.pro .portfolio-feature blockquote{border-left-color:#adc7e5}
+.pro .portfolio-feature .portfolio-card__media{background:#adc7e528;padding:1rem;border-radius:24px}
+.pro .portfolio-card:not(.portfolio-feature) .portfolio-card__title{letter-spacing:-.035em}
+.pro .portfolio-card:not(.portfolio-feature) .portfolio-card__media a:first-child img{box-shadow:0 10px 22px #14243c24}
+.pro .pro-tech-surface{background:linear-gradient(135deg,#d5e0ed,#e4eaf1)}
+.pro .tech-heading h2{color:#1c3150}
+.pro .tech-tools li{background:#e4eaf1;border-color:#4d64894a;border-radius:17px;box-shadow:0 4px 12px #1c31500a;transition:transform .25s,background .25s}
+.pro .tech-tools li:hover{background:#adc7e534;transform:translateY(-3px)}
+.pro .tech-icon{color:#1c3150;background:#adc7e54f}
+.pro .tech-tools li:hover .tech-icon{background:#1c3150;color:#eff4fa}
+.pro-about-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate;background:#dce5ef;border-radius:50%;aspect-ratio:1;max-width:285px;width:100%;margin-inline:auto;padding:2rem;box-shadow:0 16px 50px #14243c30}
+.pro-about-mark img{width:90%;height:auto;mix-blend-mode:multiply;display:block}
+.pro .pro-about-mark p{margin:.25rem 0 0;color:#4d6489;font-size:.72rem;font-weight:700;text-align:center}
+.pro .exp-philosophy{padding:2.4rem 0 2rem;background:#dce5ef}
+.pro .exp-philosophy-item{background:linear-gradient(135deg,#14243c,#324d70);box-shadow:0 15px 25px #1c315018}
+.pro .exp-philosophy-item:nth-child(2){background:linear-gradient(130deg,#adc7e5,#dce5ef);border:1px solid #4d648924}
+.pro .exp-philosophy-item h3{font-weight:600}
+.pro .exp-values li{background:#adc7e54e;border:1px solid #4d64892b}
+.pro-team{padding:2.5rem 0 3.6rem;background:linear-gradient(180deg,#dce5ef,#e4eaf1)}
+.org-chart{text-align:center;max-width:1120px;margin:2rem auto 0}
+.org-leader{max-width:330px;margin:0 auto}
+.org-caption{display:block;letter-spacing:.11em;font-size:.64rem;font-weight:800;color:#4d6489;margin-bottom:.6rem}
+.org-person{position:relative;background:#e4eaf1;border:1px solid #4d648938;border-radius:22px;padding:1rem;display:flex;flex-direction:column;align-items:center;gap:.25rem;min-height:166px;justify-content:center;transition:transform .25s,box-shadow .25s}
+.org-person:hover{transform:translateY(-3px);box-shadow:0 12px 25px #1c31501c}
+.org-leader .org-person{background:linear-gradient(135deg,#14243c,#324d70);color:#eff4fa;border-color:#adc7e5;min-height:170px}
+.org-avatar{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#adc7e568;color:#1c3150;font:700 .97rem var(--cp-font-display);margin-bottom:.15rem}
+.org-leader .org-avatar{background:#adc7e5;color:#1c3150}
+.org-person h3{color:#1c3150;font-size:1rem;line-height:1.25;letter-spacing:-.025em;font-weight:600;max-width:255px}
+.org-person strong{font-size:.85rem;color:#4d6489;line-height:1.3;font-weight:800}
+.org-person p{font-size:.76rem;color:#343f50;line-height:1.4;max-width:255px}
+.org-leader .org-person h3,.org-leader .org-person strong,.org-leader .org-person p{color:#eff4fa}
+.org-stem{height:28px;width:1px;background:#4d648978;margin:auto}
+.org-stem.small{height:24px}
+.org-branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.35rem;position:relative;padding-top:22px}
+.org-branches::before{content:"";position:absolute;top:0;left:16.2%;right:16.2%;height:1px;background:#4d648978}
+.org-branch{position:relative;min-width:0}
+.org-branch::before{content:"";position:absolute;top:-22px;left:50%;height:22px;width:1px;background:#4d648978}
+.org-branch .org-person:last-child{background:#dce5ef}
+.chicken-widget{position:fixed;z-index:1500;bottom:24px;right:24px;font-family:var(--cp-font-body);color:#1c3150}
+.chicken-launch{display:flex;align-items:center;gap:.45rem;border:1px solid #adc7e578;border-radius:999px;background:#1c3150;color:#eff4fa;padding:.35rem .75rem .35rem .35rem;font-weight:800;font-size:.87rem;box-shadow:0 9px 28px #14243c46;cursor:pointer;transition:transform .25s,background .25s}
+.chicken-launch svg{width:38px;height:38px;display:block}
+.chicken-launch i{width:7px;height:7px;border-radius:50%;background:#adc7e5}
+.chicken-launch:hover{background:#4d6489;transform:translateY(-2px)}
+.chicken-panel{position:absolute;right:0;bottom:59px;width:min(355px,calc(100vw - 32px));max-height:calc(100dvh - 100px);background:#eff4fa;border:1px solid #4d648951;border-radius:24px;overflow:hidden;box-shadow:0 16px 55px #14243c45}
+.chicken-panel:not([hidden]){display:flex;flex-direction:column;animation:chicken-enter .22s ease-out}
+@keyframes chicken-enter{from{opacity:.2;transform:translateY(9px) scale(.98)}to{opacity:1;transform:none}}
+.chicken-head{background:linear-gradient(135deg,#14243c,#324d70);color:#eff4fa;display:flex;gap:.65rem;align-items:center;padding:1rem}
+.chicken-icon{width:43px;height:43px;flex:none;display:grid;place-items:center;background:#adc7e520;border-radius:50%}.chicken-icon svg{width:40px;height:40px}
+.chicken-head h2{color:#eff4fa;font:700 1rem/1.2 var(--cp-font-display);letter-spacing:-.025em}
+.chicken-head p{color:#adc7e5;font-size:.72rem;line-height:1.35}
+.chicken-close{margin-left:auto;background:transparent;border:1px solid #adc7e550;color:#eff4fa;font-size:1.45rem;line-height:1;border-radius:50%;width:33px;height:33px;cursor:pointer;flex:none}
+.chicken-conversation{min-height:160px;max-height:290px;overflow-y:auto;display:flex;flex-direction:column;gap:.65rem;padding:.85rem;background:#e4eaf1;scrollbar-width:thin}
+.chicken-message{padding:.63rem .78rem;border-radius:14px;align-self:flex-start;max-width:92%;font-size:.82rem;line-height:1.45;background:#f0f4f9;color:#1c3150;overflow-wrap:anywhere}
+.chicken-message.user{align-self:flex-end;background:#1c3150;color:#eff4fa;border-bottom-right-radius:4px}
+.chicken-message.bot{border-bottom-left-radius:4px}
+.chicken-message a{color:#1c3150;font-size:.77rem;display:block;font-weight:800;margin-top:.35rem;text-decoration:underline;text-underline-offset:3px}
+.chicken-suggestions{display:flex;gap:.3rem;flex-wrap:wrap;padding:.65rem .7rem .3rem}
+.chicken-suggestions button{border:1px solid #4d64894f;color:#1c3150;font-size:.71rem;background:#dce5ef;border-radius:999px;padding:.35rem .55rem;cursor:pointer;font-weight:700}
+.chicken-suggestions button:hover{background:#1c3150;color:#eff4fa}
+.chicken-form{display:flex;gap:.4rem;padding:.55rem .7rem .4rem}
+.chicken-form input{width:100%;min-width:0;flex:1;background:#fff;border:1px solid #4d64894f;border-radius:999px;padding:.65rem .75rem;font-size:.8rem;color:#1c3150}
+.chicken-form button{background:#1c3150;color:#eff4fa;border:0;width:39px;height:39px;flex:none;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.chicken-form button svg{width:18px;height:18px}
+.chicken-foot{font-size:.63rem;color:#4d6489;padding:0 .85rem .7rem;line-height:1.3}
+.chicken-widget :focus-visible{outline:2px solid #4d6489;outline-offset:2px}
+.chicken-sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
+.pro .scroll-top-btn{bottom:85px;right:26px}
+@media(max-width:920px){.org-branches{gap:.65rem}.org-person{padding:.85rem .65rem}.org-caption{font-size:.58rem}.pro-about-mark{max-width:240px}}
+@media(max-width:640px){.pro .flow-hero h1.pro-slogan{font-size:clamp(2.9rem,10.6vw,3.7rem)}.pro .flow-hero p{font-size:.95rem}.pro .flow-page-hero h1{font-size:clamp(2.05rem,8.4vw,3.1rem)}.pro-about-mark{display:none}.org-branches{grid-template-columns:1fr;gap:1rem;padding-top:0;max-width:350px;margin:auto}.org-branches::before,.org-branch::before{display:none}.org-leader{max-width:350px}.org-person{min-height:0;padding:1rem}.org-stem{height:18px}.org-branch{border-left:1px solid #4d648960;padding-left:.65rem}.org-branch .org-caption{text-align:left;margin:.3rem 0 .55rem}.pro .portfolio-feature{padding:1.2rem;border-radius:24px}.chicken-widget{bottom:15px;right:15px}.chicken-launch{padding:.27rem .63rem .27rem .28rem}.chicken-launch svg{width:34px;height:34px}.chicken-panel{bottom:53px;max-height:calc(100dvh - 84px)}.pro .scroll-top-btn{bottom:70px;right:16px}.chicken-conversation{max-height:220px}}
+@media(prefers-reduced-motion:reduce){.pro *,.pro *::before,.pro *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.pro-phase-fill.running{width:100%}}
+/* Keep message bubbles readable regardless of page-level paragraph colors. */
+.chicken-message p{color:inherit!important}
+.chicken-widget{z-index:150}
+.chicken-panel{min-height:0}

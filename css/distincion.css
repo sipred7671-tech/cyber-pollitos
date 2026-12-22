@@ -1,0 +1,51 @@
+/* Distinción: clear brand typography, full-canvas watermark and a single leadership level. */
+:root{
+  --cp-font-display:'Space Grotesk','Segoe UI',system-ui,sans-serif;
+  --cp-font-body:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;
+}
+.elite .navbar__brand{gap:.65rem}
+.elite .navbar__logo{width:62px;height:51px}
+.elite .navbar__brand-text{border-left:1px solid #4d64894d;padding-left:.72rem;gap:.2rem}
+.elite .navbar__brand-name{font-family:var(--cp-font-display);font-size:1.15rem;line-height:1;letter-spacing:-.045em;font-weight:700;color:#14243c;white-space:nowrap}
+.elite .navbar__brand-name span{color:#4d6489}
+.elite .navbar__brand-tag{font-family:var(--cp-font-body);font-size:.62rem;letter-spacing:.12em;font-weight:700;line-height:1.25;color:#4d6489}
+.elite .flow-hero h1.pro-slogan{letter-spacing:-.057em}
+.elite .flow-page-hero h1{letter-spacing:-.045em}
+.elite .brand-canvas{position:relative;isolation:isolate;background:#dce5ef}
+.elite .brand-canvas::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url('../imagens/Logotipo%20Cyber%20Pollitos%20con%20%C3%A1guila%20futurista.png') center center/min(94vw,1050px) auto no-repeat;opacity:.135;filter:grayscale(.35)}
+/* The dark introductory header stays clean and unmarked. The mark is revealed below it,
+   and remains centered while the page scrolls; translucent surfaces preserve legibility. */
+.elite .brand-canvas>.page-hero{position:relative;background:radial-gradient(ellipse at 90% 25%,#4d648952,transparent 58%),linear-gradient(135deg,#14243c,#1c3150)}
+.elite .brand-canvas>.page-hero::before{display:none}
+.elite .brand-canvas>#catalogo,.elite .brand-canvas>.pro-projects-surface,.elite .brand-canvas>.pro-tech-surface,.elite .brand-canvas>.exp-philosophy,.elite .brand-canvas>.pro-team,.elite .brand-canvas>.impact-more{background:linear-gradient(145deg,#d5e0ed32,#e4eaf138)}
+.elite .brand-canvas>#proceso{background:radial-gradient(ellipse at 80% 15%,#4d64899c,transparent 60%),#1c3150ed}
+.elite .brand-canvas .tech-tools li,.elite .brand-canvas .service-card:not(.is-filtered-out){background:#e4eaf1c7;backdrop-filter:blur(6px)}
+.elite .brand-canvas .tech-tools li:hover,.elite .brand-canvas .service-card:not(.is-filtered-out):hover{background:#adc7e5be}
+.elite .brand-canvas .exp-philosophy-item:nth-child(2){background:linear-gradient(130deg,#adc7e5d9,#e4eaf1b8)}
+.elite .direct-chart .org-leader{max-width:365px}
+.elite .direct-chart .org-leader .org-person{min-height:180px}
+.elite .org-direct-label{font-size:.67rem;letter-spacing:.14em;color:#4d6489;font-weight:800;padding:.48rem 1rem;border-radius:999px;background:#dce5ef;border:1px solid #4d64894f;display:inline-block}
+.elite .org-direct-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;position:relative;margin-top:16px;padding-top:22px}
+.elite .org-direct-grid::before{content:"";position:absolute;top:0;left:16%;right:16%;height:1px;background:#4d64898a}
+.elite .org-direct-grid::after{content:"";position:absolute;top:-16px;left:50%;height:16px;width:1px;background:#4d64898a}
+.elite .org-direct-grid .org-person{min-height:180px;background:linear-gradient(155deg,#eff4fae6,#dce5efc7)}
+.elite .org-direct-grid .org-person:nth-child(-n+3)::before{content:"";position:absolute;top:-23px;left:50%;height:22px;width:1px;background:#4d64898a}
+.elite .org-direct-grid .org-person:nth-child(3n+2) .org-avatar{background:#4d6489;color:#eff4fa}
+.elite .org-direct-grid .org-person:nth-child(3n) .org-avatar{background:#d3e1f0;color:#1c3150}
+.elite .org-direct-grid .org-person strong{font-size:.84rem}
+.elite .page-contacto .form-field input{min-height:48px}
+@media (min-width:921px) and (max-width:1100px){
+ .elite .navbar__brand-name{font-size:1rem}
+ .elite .navbar__logo{width:52px}
+ .elite .navbar__brand-tag{display:block;font-size:.53rem}
+ .elite .navbar__container{gap:.75rem}
+}
+@media(max-width:640px){
+ .elite .navbar__brand-name{font-size:1rem}
+ .elite .navbar__brand-tag{font-size:.53rem}
+ .elite .navbar__logo{width:51px;height:42px}
+ .elite .brand-canvas::before{background-size:112vw auto;opacity:.15}
+ .elite .org-direct-grid{grid-template-columns:1fr;max-width:365px;margin:12px auto 0;padding:0 0 0 12px;border-left:1px solid #4d64898a;gap:.75rem}
+ .elite .org-direct-grid::before,.elite .org-direct-grid::after,.elite .org-direct-grid .org-person::before{display:none}
+ .elite .org-direct-grid .org-person{min-height:0;padding:1rem}
+}
